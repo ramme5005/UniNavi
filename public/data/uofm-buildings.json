@@ -1,0 +1,6563 @@
+[
+ {
+  "id": 1,
+  "name": "Administration Building",
+  "listName": "Administration Building",
+  "abbr": "AD",
+  "address": "3720 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-3370",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ad.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/1",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/1/int",
+  "departments": [
+   {
+    "name": "Academic Affairs",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Academic Personnel Records",
+    "room": "382",
+    "phone": "901-678-2082"
+   },
+   {
+    "name": "Academic Programs and Assessment",
+    "room": "217",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Academic Programs and Effectiveness",
+    "room": "217",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Accounting Office",
+    "room": "275",
+    "phone": "901-678-2271"
+   },
+   {
+    "name": "Accounts Payable / Travel, A-G",
+    "room": "275",
+    "phone": "901-678-3821"
+   },
+   {
+    "name": "Accounts Payable / Travel, H-P",
+    "room": "275",
+    "phone": "901-678-3829"
+   },
+   {
+    "name": "Accounts Payable / Travel, Q-Z",
+    "room": "275",
+    "phone": "901-678-3827"
+   },
+   {
+    "name": "Advancement, Office of",
+    "room": "319",
+    "phone": "901-678-4376"
+   },
+   {
+    "name": "Animal Care Facilities, Veterinarian",
+    "room": "309",
+    "phone": "901-678-2359"
+   },
+   {
+    "name": "Applicant Services",
+    "room": "229",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Art Services",
+    "room": "301",
+    "phone": "901-678-2608"
+   },
+   {
+    "name": "Assistant to the President",
+    "room": "374",
+    "phone": "901-678-5613"
+   },
+   {
+    "name": "Assistant to the President - Office Operations",
+    "room": "341",
+    "phone": "901-678-3042"
+   },
+   {
+    "name": "Assistant to the President - Partnerships",
+    "room": "341",
+    "phone": "901-678-5344"
+   },
+   {
+    "name": "Associate Vice President - Communications, Public Relations and Marketing",
+    "room": "308",
+    "phone": "901-678-3949"
+   },
+   {
+    "name": "Associate Vice President - Development",
+    "room": "319",
+    "phone": "901-678-1335"
+   },
+   {
+    "name": "Associate Vice President - Information Technology Services",
+    "room": "377",
+    "phone": "901-678-5650"
+   },
+   {
+    "name": "Asst. Vice President - Finance",
+    "room": "367",
+    "phone": "901-678-2261"
+   },
+   {
+    "name": "Asst. Vice Provost - Academic Programs and Effectiveness",
+    "room": "217",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Asst. Vice Provost - Undergraduate Studies",
+    "room": "219",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Attorney, University",
+    "room": "201",
+    "phone": "901-678-2155"
+   },
+   {
+    "name": "AVP / Chief HR Officer- Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Board of Visitors",
+    "room": "204",
+    "phone": "901-678-3914"
+   },
+   {
+    "name": "Business and Finance, Division of",
+    "room": "367",
+    "phone": "901-678-2121"
+   },
+   {
+    "name": "Business Development",
+    "room": "371",
+    "phone": "901-678-2307"
+   },
+   {
+    "name": "Business Officer - Academic Affairs",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Business Services",
+    "room": "371",
+    "phone": "901-678-2307"
+   },
+   {
+    "name": "Campus Information System",
+    "room": "134",
+    "phone": "901-678-3881"
+   },
+   {
+    "name": "Chief Financial Officer - Business and Finance",
+    "room": "367",
+    "phone": "901-678-2121"
+   },
+   {
+    "name": "Client Support Services",
+    "room": "100",
+    "phone": "901-678-3880"
+   },
+   {
+    "name": "Communications Services",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Communications Services (Media Relations)",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Computer Systems Support",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Controller, Office of",
+    "room": "275",
+    "phone": "901-678-4530"
+   },
+   {
+    "name": "Corporate and Foundation Giving",
+    "room": "319",
+    "phone": "901-678-4376"
+   },
+   {
+    "name": "Creative Services, (Publications)",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Director - Academic Programs and Assessment",
+    "room": "219",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Director - Auditing-Internal",
+    "room": "271",
+    "phone": "901-678-2124"
+   },
+   {
+    "name": "Director - Communications Services",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Director - Infrastructure",
+    "room": "105",
+    "phone": "901-678-3861"
+   },
+   {
+    "name": "Director - Institutional Research",
+    "room": "211",
+    "phone": "901-678-2231"
+   },
+   {
+    "name": "Director - Internal Audit",
+    "room": "271",
+    "phone": "901-678-2125"
+   },
+   {
+    "name": "Director - Operations",
+    "room": "105",
+    "phone": "901-678-3756"
+   },
+   {
+    "name": "Director - Planning and Research - Business and Finance",
+    "room": "367",
+    "phone": "901-678-3888"
+   },
+   {
+    "name": "Director - Research Support Services",
+    "room": "315",
+    "phone": "901-678-2036"
+   },
+   {
+    "name": "Director - Strategic Planning and Administration",
+    "room": "377",
+    "phone": "901-678-8324"
+   },
+   {
+    "name": "Director of Administration - Academic Affairs",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Director of Finance - Academic Affairs",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Employee Relations and Engagement - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Employee Training - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Enrollment Systems - Enrollment Services",
+    "room": "226",
+    "phone": "901-678-5218"
+   },
+   {
+    "name": "Executive Asst to the Chief Finance Officer",
+    "room": "267",
+    "phone": "901-678-2121"
+   },
+   {
+    "name": "Executive Asst. to SVP of Advancement",
+    "room": "323",
+    "phone": "901-678-3951"
+   },
+   {
+    "name": "Executive Asst. to the President - Government Relations",
+    "room": "371",
+    "phone": "901-678-5561"
+   },
+   {
+    "name": "Executive Asst. to the President - Partnerships and Administration",
+    "room": "341",
+    "phone": "901-678-5344"
+   },
+   {
+    "name": "Experts List",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Faculty Administrative Services",
+    "room": "374",
+    "phone": "901-678-2082"
+   },
+   {
+    "name": "Faculty Senate",
+    "room": "382",
+    "phone": "901-678-2512"
+   },
+   {
+    "name": "Faculty Senate President",
+    "room": "382",
+    "phone": "901-678-2512"
+   },
+   {
+    "name": "Financial Planning",
+    "room": "151",
+    "phone": "901-678-2117"
+   },
+   {
+    "name": "Financial Reporting",
+    "room": "275",
+    "phone": "901-678-2271"
+   },
+   {
+    "name": "Focus on Finance",
+    "room": "275",
+    "phone": "901-678-2271"
+   },
+   {
+    "name": "General Accounting",
+    "room": "275",
+    "phone": "901-678-2271"
+   },
+   {
+    "name": "Gift Giving",
+    "room": "319",
+    "phone": "901-678-4376"
+   },
+   {
+    "name": "Government Relations and Public Policy, Office of",
+    "room": "371",
+    "phone": "901-678-5561"
+   },
+   {
+    "name": "Grants / Contracts",
+    "room": "275",
+    "phone": "901-678-4769"
+   },
+   {
+    "name": "Grants and Contracts - Accounting",
+    "room": "275",
+    "phone": "901-678-3818"
+   },
+   {
+    "name": "Graphic Standards",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "HR Records Management - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Human Resources, Department of",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Human Subjects Research / Institutional Review Board",
+    "room": "315",
+    "phone": "901-678-5071"
+   },
+   {
+    "name": "Individual Gifts",
+    "room": "319",
+    "phone": "901-678-3951"
+   },
+   {
+    "name": "Information Technology Services (ITS)",
+    "room": "377",
+    "phone": "901-678-8324"
+   },
+   {
+    "name": "Injury Reports - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Institutional Equity Officer",
+    "room": "156",
+    "phone": "901-678-2713"
+   },
+   {
+    "name": "Institutional Equity, Office for",
+    "room": "156",
+    "phone": "901-678-2713"
+   },
+   {
+    "name": "Institutional Research",
+    "room": "216A",
+    "phone": "901-678-2231"
+   },
+   {
+    "name": "Insurance / Faculty and Staff",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Insurance / Faculty and Staff",
+    "room": "165",
+    "phone": "901-678-4269"
+   },
+   {
+    "name": "Internal Audit",
+    "room": "271",
+    "phone": "901-678-2124"
+   },
+   {
+    "name": "Internet2",
+    "room": "112",
+    "phone": "901-678-2406"
+   },
+   {
+    "name": "Legal Counsel, Office of",
+    "room": "201",
+    "phone": "901-678-2155"
+   },
+   {
+    "name": "Manager - Faculty Administrative Services",
+    "room": "374",
+    "phone": "901-678-2082"
+   },
+   {
+    "name": "Marketing - (Media Relations)",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Marketing and Communications",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Media Room",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Organization & Employee Development",
+    "room": "165",
+    "phone": "901-678-4231"
+   },
+   {
+    "name": "Payroll",
+    "room": "272",
+    "phone": "901-678-3841"
+   },
+   {
+    "name": "Photography - Marketing and Communications",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Planned Giving",
+    "room": "319",
+    "phone": "901-678-3951"
+   },
+   {
+    "name": "President, Office of the",
+    "room": "341",
+    "phone": "901-678-2234"
+   },
+   {
+    "name": "Procurement and Contract Services",
+    "room": "115",
+    "phone": "901-678-2265"
+   },
+   {
+    "name": "Property",
+    "room": "275",
+    "phone": "901-678-3836"
+   },
+   {
+    "name": "Provost, Office of the",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Records and Forms Coordinator",
+    "room": "367",
+    "phone": "901-678-3901"
+   },
+   {
+    "name": "Research Support Services, Office of",
+    "room": "315",
+    "phone": "901-678-2533"
+   },
+   {
+    "name": "Retirement / Faculty and Staff",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Safety Officer",
+    "room": "291",
+    "phone": "901-678-2256"
+   },
+   {
+    "name": "Service Desk",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Service Desk",
+    "room": "100",
+    "phone": "901-678-8110"
+   },
+   {
+    "name": "SGA Exec. Advisor",
+    "room": "235",
+    "phone": "901-678-2114"
+   },
+   {
+    "name": "Shared Services Center",
+    "room": "192",
+    "phone": "901-678-1780"
+   },
+   {
+    "name": "Space Planning and Utilization, Office of",
+    "room": "382",
+    "phone": "901-678-4728"
+   },
+   {
+    "name": "Speaker's Bureau",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Special Events",
+    "room": "322",
+    "phone": "901-678-5582"
+   },
+   {
+    "name": "Sponsored Project Officers",
+    "room": "315",
+    "phone": "901-678-2836"
+   },
+   {
+    "name": "Sponsored Project Officers",
+    "room": "315",
+    "phone": "901-678-4146"
+   },
+   {
+    "name": "Student Academic Success / Enrollment Services",
+    "room": "231",
+    "phone": "901-678-2114"
+   },
+   {
+    "name": "Student Academic Success, Division of",
+    "room": "231",
+    "phone": "901-678-2114"
+   },
+   {
+    "name": "Student Ambassador Board",
+    "room": "323",
+    "phone": "901-678-5314"
+   },
+   {
+    "name": "Systems Development - Business and Finance Support Services, Office of",
+    "room": "151",
+    "phone": "901-678-3948"
+   },
+   {
+    "name": "This Week e-Newsletter",
+    "room": "308",
+    "phone": "901-678-3541"
+   },
+   {
+    "name": "Travel Authorizations",
+    "room": "275",
+    "phone": "901-678-3828"
+   },
+   {
+    "name": "University Benefits Administration - Educational Assistance - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "University Benefits Administration - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "University Benefits Administration - Insurance - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "University Benefits Administration - Other Benefits - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "University Benefits Administration - Retirement - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "University of Memphis Magazine",
+    "room": "308",
+    "phone": "901-678-3811"
+   },
+   {
+    "name": "Update Newsletter",
+    "room": "308",
+    "phone": "901-678-3811"
+   },
+   {
+    "name": "Vice President - Student Academic Success",
+    "room": "231",
+    "phone": "901-678-2114"
+   },
+   {
+    "name": "Vice Provost - Academic Affairs",
+    "room": "360",
+    "phone": "901-678-2119"
+   },
+   {
+    "name": "Vice Provost - Assessment, Institutional Research and Reporting",
+    "room": "217",
+    "phone": "901-678-2156"
+   },
+   {
+    "name": "Vice Provost - Undergraduate Programs",
+    "room": "231",
+    "phone": "901-678-2894"
+   },
+   {
+    "name": "Vice Provost / CIO - Information Technology",
+    "room": "377",
+    "phone": "901-678-8324"
+   },
+   {
+    "name": "Web Coordinator",
+    "room": "308",
+    "phone": "901-678-2843"
+   },
+   {
+    "name": "Workforce Management - Employment - Staff - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   },
+   {
+    "name": "Workforce Management - Human Resources",
+    "room": "165",
+    "phone": "901-678-3573"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "name": "Alumni Center",
+  "listName": "Alumni Center",
+  "abbr": "AC",
+  "address": "635 Normal Street",
+  "cityLine": "Memphis, TN 38152-3760",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ac.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/2",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/2/int",
+  "departments": [
+   {
+    "name": "Academic Fund",
+    "room": null,
+    "phone": "901-678-2586"
+   },
+   {
+    "name": "Alumni Association",
+    "room": null,
+    "phone": "901-678-5314"
+   },
+   {
+    "name": "Alumni Association",
+    "room": null,
+    "phone": "800-678-8729"
+   },
+   {
+    "name": "Alumni Center",
+    "room": null,
+    "phone": "901-678-2586"
+   },
+   {
+    "name": "Alumni Records",
+    "room": null,
+    "phone": "901-678-2586"
+   },
+   {
+    "name": "Executive Director - Alumni Association",
+    "room": "208",
+    "phone": "901-678-5314"
+   },
+   {
+    "name": "Foundation, The University of Memphis",
+    "room": "108",
+    "phone": "901-678-3956"
+   },
+   {
+    "name": "Greater Memphis Association for Quality",
+    "room": "213",
+    "phone": "901-678-4268"
+   },
+   {
+    "name": "Scholarship Agreements",
+    "room": null,
+    "phone": "901-678-3956"
+   },
+   {
+    "name": "Student Alumni Association",
+    "room": null,
+    "phone": "901-678-5314"
+   },
+   {
+    "name": "University of Memphis Association of Retirees (UMAR)",
+    "room": null,
+    "phone": null
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "name": "Annex IV",
+  "listName": "Annex IV",
+  "abbr": null,
+  "address": "505 Zach H Curlin Street",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/184",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/184/int",
+  "departments": []
+ },
+ {
+  "id": 81,
+  "name": "Art and Communication Building",
+  "listName": "Art and Communication Building",
+  "abbr": "ACB",
+  "address": "3715 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/acb.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/81",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/81/int",
+  "departments": [
+   {
+    "name": "Art and Design Department",
+    "room": "200",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Art Education",
+    "room": "200",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Art History",
+    "room": "200",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Communication, Department of",
+    "room": "212",
+    "phone": "901-678-2565"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "142",
+    "phone": null
+   },
+   {
+    "name": "Computer Lab",
+    "room": "303",
+    "phone": null
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "247",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "250",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "301",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "312",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "314",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "150",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "152",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "31",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "35",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "54",
+    "phone": null
+   },
+   {
+    "name": "The Martha and Robert Fogelman Galleries of Contemporary Art",
+    "room": "200",
+    "phone": "901-678-3052"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "name": "Art Building",
+  "listName": "Art Building",
+  "abbr": "AB",
+  "address": "3700 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ab.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/3",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/3/int",
+  "departments": [
+   {
+    "name": "Ceramics",
+    "room": "107",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Core",
+    "room": "120",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Graphic Design",
+    "room": "120",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Sculpture",
+    "room": "103",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "127",
+    "phone": "901-678-8888"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "name": "Athletic Office Building/Hardaway Hall of Fame",
+  "listName": "Athletic Office Building/Hardaway Hall of Fame",
+  "abbr": "AOB",
+  "address": "570 Normal Street",
+  "cityLine": "Memphis, TN 38152-3730",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/aob.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/5",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/5/int",
+  "departments": [
+   {
+    "name": "Assoc. AD / Business and Finance",
+    "room": "109",
+    "phone": "901-678-2453"
+   },
+   {
+    "name": "Assoc. AD / Compliance",
+    "room": "109",
+    "phone": "901-678-4117"
+   },
+   {
+    "name": "Assoc. AD / External Affairs",
+    "room": "119",
+    "phone": "901-678-5076"
+   },
+   {
+    "name": "Asst. AD / Communications",
+    "room": "203",
+    "phone": "901-678-4150"
+   },
+   {
+    "name": "Asst. AD / Finance",
+    "room": "205",
+    "phone": "901-678-4116"
+   },
+   {
+    "name": "Asst. AD / Support Groups",
+    "room": "119",
+    "phone": "901-678-2334"
+   },
+   {
+    "name": "Athletic Administration",
+    "room": "109",
+    "phone": "901-678-2088"
+   },
+   {
+    "name": "Athletic Marketing",
+    "room": "203",
+    "phone": "901-678-4142"
+   },
+   {
+    "name": "Athletic Media Relations",
+    "room": "203E",
+    "phone": "901-678-2337"
+   },
+   {
+    "name": "Athletics",
+    "room": "203",
+    "phone": null
+   },
+   {
+    "name": "Athletics, Intercollegiate - Men",
+    "room": "201",
+    "phone": "901-678-2335"
+   },
+   {
+    "name": "Athletics, Intercollegiate - Women",
+    "room": "201",
+    "phone": "901-678-2315"
+   },
+   {
+    "name": "Baseball",
+    "room": "207",
+    "phone": "901-678-4137"
+   },
+   {
+    "name": "Basketball - Men",
+    "room": "119",
+    "phone": "901-678-2346"
+   },
+   {
+    "name": "Basketball - Women",
+    "room": "201",
+    "phone": "901-678-4120"
+   },
+   {
+    "name": "Business Office - Athletics",
+    "room": "205",
+    "phone": "901-678-2335"
+   },
+   {
+    "name": "CHAMPS Life Skills Program",
+    "room": "111",
+    "phone": "901-678-2707"
+   },
+   {
+    "name": "Compliance Office - Athletics",
+    "room": "109",
+    "phone": "901-678-2088"
+   },
+   {
+    "name": "Director - Athletics",
+    "room": "001",
+    "phone": "901-678-2335"
+   },
+   {
+    "name": "Football",
+    "room": "130",
+    "phone": "901-678-2341"
+   },
+   {
+    "name": "Golf - Men",
+    "room": "207",
+    "phone": "901-678-4136"
+   },
+   {
+    "name": "Golf - Women",
+    "room": "201",
+    "phone": "901-678-4121"
+   },
+   {
+    "name": "Olympic Sports - Men",
+    "room": "207",
+    "phone": "901-678-2452"
+   },
+   {
+    "name": "Olympic Sports - Women",
+    "room": "201",
+    "phone": "901-678-2315"
+   },
+   {
+    "name": "Rifle Team",
+    "room": "207",
+    "phone": "901-678-2452"
+   },
+   {
+    "name": "Soccer - Men",
+    "room": "207",
+    "phone": "901-678-2452"
+   },
+   {
+    "name": "Soccer - Women",
+    "room": "201",
+    "phone": "901-678-3427"
+   },
+   {
+    "name": "Sports Information",
+    "room": "203",
+    "phone": "901-678-2337"
+   },
+   {
+    "name": "Tennis - Men",
+    "room": "207",
+    "phone": "901-678-2452"
+   },
+   {
+    "name": "Tennis - Women",
+    "room": "201",
+    "phone": "901-678-2328"
+   },
+   {
+    "name": "Ticket Office - Athletics",
+    "room": "124",
+    "phone": "901-678-2331"
+   },
+   {
+    "name": "Tiger Clubs",
+    "room": "119",
+    "phone": "901-678-2334"
+   },
+   {
+    "name": "Track - Men",
+    "room": "207",
+    "phone": "901-678-2452"
+   },
+   {
+    "name": "Track - Women",
+    "room": "201",
+    "phone": "901-678-4119"
+   },
+   {
+    "name": "Volleyball - Women",
+    "room": "201",
+    "phone": "901-678-3570"
+   },
+   {
+    "name": "Women's Athletics",
+    "room": "201",
+    "phone": "901-678-2315"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "name": "E.C. Ball Hall",
+  "listName": "Ball Hall, E.C.",
+  "abbr": "BH",
+  "address": "3798 Walker Avenue",
+  "cityLine": "Memphis, TN 38152-3570",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/bh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/6",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/6/int",
+  "departments": [
+   {
+    "name": "Academic Advisor, Undergraduate - Education",
+    "room": "202",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "Admission to Teacher Education Program - Education",
+    "room": "202",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "Assoc. Dean - Administration - Education",
+    "room": "215",
+    "phone": "901-678-4265"
+   },
+   {
+    "name": "Asst. Dean - Education",
+    "room": "200",
+    "phone": "901-678-4265"
+   },
+   {
+    "name": "Campus School Lab",
+    "room": "314",
+    "phone": null
+   },
+   {
+    "name": "Computer Lab",
+    "room": "310",
+    "phone": null
+   },
+   {
+    "name": "Computer Lab",
+    "room": "316",
+    "phone": null
+   },
+   {
+    "name": "Counseling, Educational Psychology and Research (CEPR)",
+    "room": "100",
+    "phone": "901-678-2841"
+   },
+   {
+    "name": "Dean - College of Education",
+    "room": "215",
+    "phone": "901-678-4265"
+   },
+   {
+    "name": "Early Childhood Education",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Education, College of",
+    "room": "215",
+    "phone": "901-678-4265"
+   },
+   {
+    "name": "Elementary Education",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Graduate Advising - ICL",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Graduate Advisor - ICL",
+    "room": "409",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Graduate Studies - Education",
+    "room": "215",
+    "phone": "901-678-2363"
+   },
+   {
+    "name": "Instruction and Curriculum Leadership (ICL)",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Instructional Design and Technology",
+    "room": "421B",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Leadership, Department of",
+    "room": "123",
+    "phone": "901-678-2369"
+   },
+   {
+    "name": "Reading Education",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Secondary Education",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "107",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "109",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "110",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "111",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "124",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "201",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "203",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "209",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "210",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "301",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Special Education (ICL)",
+    "room": "406",
+    "phone": "901-678-2365"
+   },
+   {
+    "name": "Student Teaching",
+    "room": "200",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "Teacher Certification and Graduation Analyst",
+    "room": "202",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "Teacher Education and Student Services",
+    "room": "202",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "Teacher Licensure",
+    "room": "202",
+    "phone": "901-678-2377"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Education",
+    "room": "312",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Education",
+    "room": "205",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Education",
+    "room": "309",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Undergraduate Advising - ICL",
+    "room": "406",
+    "phone": "901-678-2377"
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "name": "Baptist Student Union",
+  "listName": "Baptist Student Union",
+  "abbr": "1",
+  "address": "469 Patterson Street",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/baptist.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/87",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/87/int",
+  "departments": [
+   {
+    "name": "Baptist Student Union",
+    "room": null,
+    "phone": "901-458-7589"
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "name": "Barth House Episcopal Center",
+  "listName": "Barth House Episcopal Center",
+  "abbr": "2",
+  "address": "409 Patterson Street",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/barth.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/88",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/88/int",
+  "departments": [
+   {
+    "name": "Barth House - Episcopalian",
+    "room": null,
+    "phone": null
+   },
+   {
+    "name": "Religious Life Staff",
+    "room": null,
+    "phone": "901-327-8943"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "name": "Billy Mac Jones Building",
+  "listName": "Billy Mac Jones Building",
+  "abbr": "BMJ",
+  "address": "633 Normal Street",
+  "cityLine": "Memphis, TN 38152-3750",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/bmj.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/7",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/7/int",
+  "departments": [
+   {
+    "name": "Annual Giving",
+    "room": "200",
+    "phone": "901-678-3955"
+   },
+   {
+    "name": "Phonathons",
+    "room": "200",
+    "phone": "901-678-3955"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "name": "V. Lane Rawlins Service Court Facility (Bookstore)",
+  "listName": "Bookstore / V. Lane Rawlins Service Court Facility",
+  "abbr": "BS",
+  "address": "506 University",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/bs.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/8",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/8/int",
+  "departments": [
+   {
+    "name": "Bookstore",
+    "room": "100",
+    "phone": "901-678-2011"
+   },
+   {
+    "name": "Copier Vending",
+    "room": "212",
+    "phone": "901-678-5234"
+   },
+   {
+    "name": "Customer Service",
+    "room": null,
+    "phone": "901-678-2838"
+   },
+   {
+    "name": "Director - Tiger Copy and Graphics",
+    "room": null,
+    "phone": "901-678-4568"
+   },
+   {
+    "name": "Manager - Tiger Copy and Graphics",
+    "room": null,
+    "phone": "901-678-2445"
+   },
+   {
+    "name": "Micrographics Center",
+    "room": "103",
+    "phone": "901-678-2987"
+   },
+   {
+    "name": "Tiger Copy & Graphics",
+    "room": "210",
+    "phone": "901-678-2838"
+   },
+   {
+    "name": "Vending Machine Services",
+    "room": "212",
+    "phone": "901-678-5234"
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "name": "John Willard Brister Hall",
+  "listName": "Brister Hall, John Willard",
+  "abbr": "JWB",
+  "address": "3669 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/jwb.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/45",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/45/int",
+  "departments": [
+   {
+    "name": "American Studies",
+    "room": "218",
+    "phone": "901-678-2716"
+   },
+   {
+    "name": "Black Scholars Unlimited",
+    "room": "102",
+    "phone": "901-678-3964"
+   },
+   {
+    "name": "Business Office - Professional and Continuing Education",
+    "room": "101",
+    "phone": "901-678-6000"
+   },
+   {
+    "name": "Chinese Student Association",
+    "room": "102",
+    "phone": null
+   },
+   {
+    "name": "College of Professional and Liberal Studies",
+    "room": "218",
+    "phone": "901-678-2716"
+   },
+   {
+    "name": "Commencement Office",
+    "room": "101",
+    "phone": "901-678-5547"
+   },
+   {
+    "name": "Commencement Office - Information Hotline",
+    "room": null,
+    "phone": "901-678-4772"
+   },
+   {
+    "name": "Compass Placement Testing",
+    "room": "112",
+    "phone": "901-678-2428"
+   },
+   {
+    "name": "Directed Study",
+    "room": "218",
+    "phone": "901-678-2716"
+   },
+   {
+    "name": "Director - Commencement",
+    "room": "101",
+    "phone": "901-678-5547"
+   },
+   {
+    "name": "Director - Commencement Office",
+    "room": "101",
+    "phone": "901-678-5547"
+   },
+   {
+    "name": "Distance Education",
+    "room": "200",
+    "phone": "901-678-8900"
+   },
+   {
+    "name": "eCampus",
+    "room": "201",
+    "phone": "901-678-8900"
+   },
+   {
+    "name": "Evaluation Services (Student Instr. Rating System)",
+    "room": "202",
+    "phone": "901-678-2181"
+   },
+   {
+    "name": "Graduate School",
+    "room": "800",
+    "phone": "901-678-4212"
+   },
+   {
+    "name": "Heritage Room",
+    "room": "203",
+    "phone": "901-678-8242"
+   },
+   {
+    "name": "International Exchange",
+    "room": "102",
+    "phone": "901-678-3750"
+   },
+   {
+    "name": "International Programs and Services (CIPS), Center for",
+    "room": "102",
+    "phone": "901-678-3750"
+   },
+   {
+    "name": "International Student Services",
+    "room": "102",
+    "phone": "901-678-4271"
+   },
+   {
+    "name": "International Students Advisor",
+    "room": "102",
+    "phone": "901-678-4271"
+   },
+   {
+    "name": "International Students Association",
+    "room": "102",
+    "phone": "901-678-4271"
+   },
+   {
+    "name": "Learning Media Center",
+    "room": "209",
+    "phone": "901-678-2098"
+   },
+   {
+    "name": "Legal Assistant Program",
+    "room": "218",
+    "phone": "901-678-2716"
+   },
+   {
+    "name": "NAACP - U of M",
+    "room": "102",
+    "phone": "901-678-3964"
+   },
+   {
+    "name": "Professional and Continuing Education",
+    "room": "101",
+    "phone": "901-678-6000"
+   },
+   {
+    "name": "Professional Training - Professional and Continuing Education",
+    "room": "101",
+    "phone": "901-678-6000"
+   },
+   {
+    "name": "Prometric Center",
+    "room": "111C",
+    "phone": "901-678-1457"
+   },
+   {
+    "name": "Registration Unit - Professional and Continuing Education",
+    "room": "100",
+    "phone": "901-678-6000"
+   },
+   {
+    "name": "Student Success Programs (SSP)",
+    "room": "102",
+    "phone": "901-678-2351"
+   },
+   {
+    "name": "Testing Center",
+    "room": "112",
+    "phone": "901-678-2428"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "name": "Browning Hall",
+  "listName": "Browning Hall",
+  "abbr": "BR",
+  "address": "3820 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-3340",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/br.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/10",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/10/int",
+  "departments": [
+   {
+    "name": "City and Regional Planning, Department Of",
+    "room": "107",
+    "phone": "901-678-2161"
+   },
+   {
+    "name": "Criminology and Criminal Justice, Department of",
+    "room": null,
+    "phone": "901-678-2737"
+   },
+   {
+    "name": "Public and Nonprofit Administration, Department of",
+    "room": "213",
+    "phone": "901-678-3360"
+   },
+   {
+    "name": "Urban Affairs and Public Policy, School of (SUAPP)",
+    "room": null,
+    "phone": "901-678-1635"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "name": "Campus School",
+  "listName": "Campus School",
+  "abbr": "CS",
+  "address": "535 Zach H Curlin Street",
+  "cityLine": "Memphis, TN 38152-3580",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/cs.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/12",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/12/int",
+  "departments": [
+   {
+    "name": "Campus Elementary School, Cafeteria",
+    "room": "127",
+    "phone": "901-678-4038"
+   },
+   {
+    "name": "Campus Elementary School, Office",
+    "room": "102",
+    "phone": "901-678-2285"
+   },
+   {
+    "name": "Campus Elementary School, Office",
+    "room": "102",
+    "phone": "901-678-2286"
+   },
+   {
+    "name": "Campus School",
+    "room": null,
+    "phone": "901-678-2285"
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "name": "Thomas G. Carpenter Student Housng Cmplx-Comty Bldg",
+  "listName": "Carpenter Student Housng Cmplx-Comty Bldg, Thomas G.",
+  "abbr": "CSH",
+  "address": "3875 Tiger Paw South",
+  "cityLine": "Memphis, TN 38152-3920",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/csh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/20",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/20/int",
+  "departments": [
+   {
+    "name": "Carpenter Complex",
+    "room": null,
+    "phone": "901-678-1641"
+   },
+   {
+    "name": "Child Care Center",
+    "room": null,
+    "phone": "901-678-5059"
+   },
+   {
+    "name": "Student Housing - Residence Life",
+    "room": null,
+    "phone": "901-678-1641"
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "name": "Catholic Student Center",
+  "listName": "Catholic Student Center",
+  "abbr": "3",
+  "address": "3625 Mynders Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/catholic.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/89",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/89/int",
+  "departments": [
+   {
+    "name": "University Catholic Center",
+    "room": null,
+    "phone": "901-323-3051"
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "name": "Centennial Place",
+  "listName": "Centennial Place",
+  "abbr": "CP",
+  "address": "3615 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/cp.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/107",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/107/int",
+  "departments": [
+   {
+    "name": "Assoc. Dean of Students - Residence Life and Dining Services",
+    "room": "175",
+    "phone": "901-678-2295"
+   },
+   {
+    "name": "Housing Office",
+    "room": "175",
+    "phone": "901-678-2295"
+   },
+   {
+    "name": "Residence Halls",
+    "room": "175",
+    "phone": "901-678-2295"
+   },
+   {
+    "name": "Residence Life and Dining Services, Department of",
+    "room": "175",
+    "phone": "901-678-2295"
+   },
+   {
+    "name": "ResNet Support",
+    "room": "135",
+    "phone": "901-678-4042"
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "name": "CERI, 3876 Central",
+  "listName": "CERI, 3876 Central",
+  "abbr": null,
+  "address": "3876 Central Avenue",
+  "cityLine": "Memphis, TN 38152-3050",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/99",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/99/int",
+  "departments": []
+ },
+ {
+  "id": 27,
+  "name": "CERI, 3890 Central",
+  "listName": "CERI, 3890 Central",
+  "abbr": "EQ2",
+  "address": "3890 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ec.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/27",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/27/int",
+  "departments": [
+   {
+    "name": "Earth Sciences - CERI",
+    "room": null,
+    "phone": "901-678-4868"
+   },
+   {
+    "name": "Earthquake Research and Information (CERI), Center for",
+    "room": null,
+    "phone": "901-678-2007"
+   },
+   {
+    "name": "Public Earthquake Resource Center (PERC)",
+    "room": null,
+    "phone": "901-678-2007"
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "name": "CERI, 3892 Central",
+  "listName": "CERI, 3892 Central",
+  "abbr": null,
+  "address": "3892 Central Avenue",
+  "cityLine": "Memphis, TN 38152-3070",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/100",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/100/int",
+  "departments": []
+ },
+ {
+  "id": 101,
+  "name": "CERI, 3904 Central",
+  "listName": "CERI, 3904 Central",
+  "abbr": null,
+  "address": "3904 Central Avenue",
+  "cityLine": "Memphis, TN 38152-3080",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/101",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/101/int",
+  "departments": []
+ },
+ {
+  "id": 102,
+  "name": "CERI, 3918 Central",
+  "listName": "CERI, 3918 Central",
+  "abbr": "EQ5",
+  "address": "3918 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/102",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/102/int",
+  "departments": [
+   {
+    "name": "U.S. Geological Survey",
+    "room": null,
+    "phone": "901-678-2007"
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "name": "Christian Student Center (Non-denominational)",
+  "listName": "Christian Student Center (Non-denominational)",
+  "abbr": "4",
+  "address": "3611 Midland Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/soma.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/90",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/90/int",
+  "departments": [
+   {
+    "name": "Soma Memphis",
+    "room": null,
+    "phone": "901-452-1717"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "name": "Clement Hall",
+  "listName": "Clement Hall",
+  "abbr": "CL",
+  "address": "3704 Walker Avenue",
+  "cityLine": "Memphis, TN 38152-3530",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/cl.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/13",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/13/int",
+  "departments": [
+   {
+    "name": "Archaeology Lab",
+    "room": "125",
+    "phone": "901-678-2618"
+   },
+   {
+    "name": "Archaeology Lab",
+    "room": "125",
+    "phone": "901-678-5276"
+   },
+   {
+    "name": "Bornblum Judaic Studies",
+    "room": "121",
+    "phone": "901-678-2919"
+   },
+   {
+    "name": "Chairman - Political Science",
+    "room": "437",
+    "phone": "901-678-2395"
+   },
+   {
+    "name": "Coordinator - Graduate Studies",
+    "room": "207",
+    "phone": "901-678-4464"
+   },
+   {
+    "name": "Graduate Advisor - Sociology",
+    "room": "207",
+    "phone": "901-678-4464"
+   },
+   {
+    "name": "Graduate Assistants - Sociology",
+    "room": "123",
+    "phone": "901-678-4723"
+   },
+   {
+    "name": "Legislative / Administrative Intern Coordinator",
+    "room": "437",
+    "phone": "901-678-2395"
+   },
+   {
+    "name": "Philosophy, Department of",
+    "room": "327",
+    "phone": "901-678-2535"
+   },
+   {
+    "name": "Political Science, Department of",
+    "room": "437",
+    "phone": "901-678-2395"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "217",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "219",
+    "phone": null
+   },
+   {
+    "name": "Sociology, Department of",
+    "room": "207",
+    "phone": "901-678-4464"
+   },
+   {
+    "name": "Southern Journal of Philosophy",
+    "room": "329",
+    "phone": "901-678-2669"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Political Science",
+    "room": "217",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Political Science",
+    "room": "217",
+    "phone": "901-678-4248"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Sociology",
+    "room": "219",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Sociology",
+    "room": "219",
+    "phone": "901-678-4248"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "317",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "317",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "Undergraduate Advisor - Sociology",
+    "room": "229A",
+    "phone": "901-678-4555"
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "name": "V. Lane Rawlins Clock Tower",
+  "listName": "Clock Tower, V. Lane Rawlins",
+  "abbr": null,
+  "address": "500 University",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ct.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/22",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/22/int",
+  "departments": []
+ },
+ {
+  "id": 14,
+  "name": "Communication and Fine Arts Building",
+  "listName": "Communication and Fine Arts Building",
+  "abbr": "CFA",
+  "address": "3750 Norriswood Avenue",
+  "cityLine": "Memphis, TN 38152-3200",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/cfa.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/14",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/14/int",
+  "departments": [
+   {
+    "name": "Art Museum",
+    "room": "142",
+    "phone": "901-678-2224"
+   },
+   {
+    "name": "Assoc. Dean - Communication and Fine Arts",
+    "room": "232",
+    "phone": "901-678-2350"
+   },
+   {
+    "name": "Asst. to the Dean - Communication and Fine Arts",
+    "room": "232",
+    "phone": "901-678-2350"
+   },
+   {
+    "name": "Band",
+    "room": "116",
+    "phone": "901-678-2263"
+   },
+   {
+    "name": "College Level Advisor and Graduation Analyst - Commmunication and Fine Arts",
+    "room": "232",
+    "phone": "901-678-2350"
+   },
+   {
+    "name": "Commercial Music",
+    "room": "106",
+    "phone": "901-678-2559"
+   },
+   {
+    "name": "Communication and Fine Arts, College of",
+    "room": "232",
+    "phone": "901-678-2350"
+   },
+   {
+    "name": "Dean - Communications and Fine Arts",
+    "room": "232",
+    "phone": "901-678-2350"
+   },
+   {
+    "name": "Egyptian Antiquities Exhibit",
+    "room": "142",
+    "phone": "901-678-2555"
+   },
+   {
+    "name": "Institute of Egyptian Art and Archaeology",
+    "room": "213",
+    "phone": "901-678-2555"
+   },
+   {
+    "name": "Music Education",
+    "room": "108",
+    "phone": "901-678-3760"
+   },
+   {
+    "name": "Music Industry",
+    "room": "106",
+    "phone": "901-678-2559"
+   },
+   {
+    "name": "Painting",
+    "room": "142",
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "105",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "203",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "University of Memphis Bands",
+    "room": "116",
+    "phone": "901-678-2263"
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "name": "Crews Center for Entrepreneurship",
+  "listName": "Crews Center for Entrepreneurship",
+  "abbr": "CCE",
+  "address": "3618 Walker Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/cce.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/195",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/195/int",
+  "departments": [
+   {
+    "name": "Crews Center for Entrepreneurship",
+    "room": null,
+    "phone": "901-678-1597"
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "name": "Dunn Hall",
+  "listName": "Dunn Hall",
+  "abbr": "DH",
+  "address": "3725 Norriswood Avenue",
+  "cityLine": "Memphis, TN 38152-3240",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/dh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/25",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/25/int",
+  "departments": [
+   {
+    "name": "Association for Computing Machinery",
+    "room": "373",
+    "phone": null
+   },
+   {
+    "name": "Chairman - Mathematical Sciences",
+    "room": "373",
+    "phone": "901-678-2482"
+   },
+   {
+    "name": "Computational Neurodynamics",
+    "room": "310",
+    "phone": "901-678-5746"
+   },
+   {
+    "name": "Computer Lab - Computer Science",
+    "room": "208",
+    "phone": "901-678-5465"
+   },
+   {
+    "name": "Computer Lab - Computer Science",
+    "room": "230",
+    "phone": "901-678-5465"
+   },
+   {
+    "name": "Computer Lab - Computer Science",
+    "room": "234",
+    "phone": "901-678-5465"
+   },
+   {
+    "name": "Computer Science",
+    "room": "307",
+    "phone": "901-678-5465"
+   },
+   {
+    "name": "Coordinator - Computer Science",
+    "room": "347",
+    "phone": "901-678-3136"
+   },
+   {
+    "name": "Math Learning Center",
+    "room": "143",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Mathematical Sciences, Department of",
+    "room": "373",
+    "phone": null
+   },
+   {
+    "name": "Mathematical Tutoring",
+    "room": "143",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Mathematics Coordinator",
+    "room": null,
+    "phone": "901-678-2482"
+   },
+   {
+    "name": "Neuropercolation",
+    "room": "300",
+    "phone": "901-678-5909"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "101",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "103",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "107",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "109",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "119",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "123",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "124",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "129",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "203",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "207",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "225",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "231",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "233",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "249",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "351",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab - Mathematical Sciences",
+    "room": "118",
+    "phone": "901-678-2483"
+   },
+   {
+    "name": "Smart Lab - Mathematical Sciences",
+    "room": "207",
+    "phone": "901-678-2483"
+   },
+   {
+    "name": "Statistics",
+    "room": "373",
+    "phone": "901-678-2482"
+   },
+   {
+    "name": "Statistics Coordinator",
+    "room": null,
+    "phone": "901-678-2482"
+   },
+   {
+    "name": "Study Strategies for College Students",
+    "room": "145",
+    "phone": "901-678-5226"
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "name": "Ellington Hall",
+  "listName": "Ellington Hall",
+  "abbr": "EH",
+  "address": "3700 Walker Avenue",
+  "cityLine": "Memphis, TN 38152-3540",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/eh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/28",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/28/int",
+  "departments": [
+   {
+    "name": "Building Manager - EH",
+    "room": "121",
+    "phone": "569-7746"
+   },
+   {
+    "name": "Chairman - Biology",
+    "room": "201",
+    "phone": "901-678-2581"
+   },
+   {
+    "name": "Faculty Renaissance Center",
+    "room": "101",
+    "phone": "901-678-2194"
+   },
+   {
+    "name": "Graduate Studies Office",
+    "room": "203",
+    "phone": "901-678-2581"
+   },
+   {
+    "name": "Herbarium",
+    "room": "216",
+    "phone": "901-678-2581"
+   },
+   {
+    "name": "Registration Information",
+    "room": "103",
+    "phone": "901-678-1312"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "111",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "100",
+    "phone": "901-678-2515"
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "name": "Engineering Administration Building",
+  "listName": "Engineering Administration Building",
+  "abbr": "EA",
+  "address": "3795 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ea.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/29",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/29/int",
+  "departments": [
+   {
+    "name": "Academic Advisor - Engineering",
+    "room": "202D",
+    "phone": "901-678-3247"
+   },
+   {
+    "name": "Assoc. Dean - Graduate - Engineering",
+    "room": "201E",
+    "phone": "901-678-2171"
+   },
+   {
+    "name": "Assoc. Dean - Undergaduate - Engineering",
+    "room": "202E",
+    "phone": "901-678-3258"
+   },
+   {
+    "name": "Asst. Dean - Recruiting / Retention - Engineering",
+    "room": "302A",
+    "phone": "901-678-3275"
+   },
+   {
+    "name": "Business Officer",
+    "room": null,
+    "phone": "901-678-2733"
+   },
+   {
+    "name": "Co-op Undergraduate",
+    "room": "202B",
+    "phone": "901-678-4933"
+   },
+   {
+    "name": "Computer Lab - Ground Water Institute",
+    "room": null,
+    "phone": "901-678-3572"
+   },
+   {
+    "name": "Dean - Engineering",
+    "room": "201",
+    "phone": "901-678-2171"
+   },
+   {
+    "name": "Director - Water on Wheels",
+    "room": "300",
+    "phone": "901-678-3062"
+   },
+   {
+    "name": "Engineering Learning Center",
+    "room": "100",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Engineering, Herff College of",
+    "room": "201",
+    "phone": "901-678-2171"
+   },
+   {
+    "name": "ESRI Support - Ground Water Institute",
+    "room": null,
+    "phone": "901-678-3913"
+   },
+   {
+    "name": "Ground Water Institute",
+    "room": "300",
+    "phone": "901-678-4315"
+   },
+   {
+    "name": "Intermodal Freight Transportation Studies (CIFTS), Center for",
+    "room": "302",
+    "phone": "901-678-3940"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "102",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "203",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "203",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "203",
+    "phone": "901-678-4220"
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "name": "Engineering Science Building",
+  "listName": "Engineering Science Building",
+  "abbr": "ES",
+  "address": "3815 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/es.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/30",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/30/int",
+  "departments": [
+   {
+    "name": "Civil Engineering, Department of",
+    "room": "104",
+    "phone": "901-678-2746"
+   },
+   {
+    "name": "Dean - Herff College of Engineering",
+    "room": "201",
+    "phone": "901-678-2171"
+   },
+   {
+    "name": "Electrical and Computer Engineering, Department of",
+    "room": "206",
+    "phone": "901-678-2175"
+   },
+   {
+    "name": "Mechanical Engineering",
+    "room": "312",
+    "phone": "901-678-2173"
+   },
+   {
+    "name": "River Studies, Center for",
+    "room": "104",
+    "phone": "901-678-2746"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "114",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "116",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "308",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "311",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "326",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "229",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "229",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "229",
+    "phone": "901-678-5034"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "229",
+    "phone": "901-678-5444"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "218",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "218",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "218",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "220",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "220",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "220",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "222",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "222",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "222",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "229",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "229",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "229",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "317",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "317",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "317",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "324",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "324",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "324",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "335",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "335",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "335",
+    "phone": "901-678-4220"
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "name": "Engineering Technology Building",
+  "listName": "Engineering Technology Building",
+  "abbr": "ET",
+  "address": "3806 Norriswood Avenue",
+  "cityLine": "Memphis, TN 38152-3210",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/et.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/31",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/31/int",
+  "departments": [
+   {
+    "name": "Biomedical Engineering",
+    "room": "330",
+    "phone": "901-678-3733"
+   },
+   {
+    "name": "Engineering Technology, Department of",
+    "room": "203",
+    "phone": "901-678-2225"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "238",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "302",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "227",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "216",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "216",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "216",
+    "phone": "901-678-5034"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "216",
+    "phone": "901-678-5444"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "236",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "236",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "236",
+    "phone": "901-678-5034"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "236",
+    "phone": "901-678-5444"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "312",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "312",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "312",
+    "phone": "901-678-5034"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Engineering",
+    "room": "312",
+    "phone": "901-678-5444"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "200",
+    "phone": "901-678-4220"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Engineering",
+    "room": "233",
+    "phone": "901-678-4220"
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "name": "FedEx Institute of Technology",
+  "listName": "FedEx Institute of Technology",
+  "abbr": "FIT",
+  "address": "365 Fogelman Drive",
+  "cityLine": "Memphis, TN 38152-3115",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/fit.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/32",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/32/int",
+  "departments": [
+   {
+    "name": "Center for Regional Economic Enrichment (CREE)",
+    "room": "201",
+    "phone": "901-678-2783"
+   },
+   {
+    "name": "Cyber Café",
+    "room": null,
+    "phone": "901-678-1590"
+   },
+   {
+    "name": "enterprise Simulation and Optimization Lab (eSOL)",
+    "room": "201",
+    "phone": "901-678-3691"
+   },
+   {
+    "name": "FedEx Institute of Technology (FIT)",
+    "room": "303",
+    "phone": "901-678-5105"
+   },
+   {
+    "name": "GROWWTH",
+    "room": "314",
+    "phone": "901-678-5981"
+   },
+   {
+    "name": "Information Assurance, Center for",
+    "room": "335A",
+    "phone": "901-678-5440"
+   },
+   {
+    "name": "Institute for Intelligent Systems",
+    "room": null,
+    "phone": "901-678-5102"
+   },
+   {
+    "name": "Multimedia Arts, Center for",
+    "room": null,
+    "phone": "901-678-1777"
+   },
+   {
+    "name": "Sales",
+    "room": "228",
+    "phone": "901-678-5000"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "226",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "227",
+    "phone": "901-678-8888"
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "name": "Elma Neal Roane Fieldhouse",
+  "listName": "Fieldhouse, Elma Neal Roane",
+  "abbr": "FH",
+  "address": "495 Zach H Curlin Street",
+  "cityLine": "Memphis, TN 38152-3480",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/fh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/33",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/33/int",
+  "departments": [
+   {
+    "name": "Academic Affairs - HMSE",
+    "room": "106B",
+    "phone": "901-678-4316"
+   },
+   {
+    "name": "Body Composition Research Laboratory",
+    "room": "171",
+    "phone": "901-678-5388"
+   },
+   {
+    "name": "Business Office - Human Movement Sciences and Education",
+    "room": "106A1",
+    "phone": "901-678-4410"
+   },
+   {
+    "name": "Cardiorespiratory / Metabolic Laboratory",
+    "room": "171",
+    "phone": "901-678-5388"
+   },
+   {
+    "name": "Chairman - Human Movement Sciences and Eduction",
+    "room": "106",
+    "phone": "901-678-4165"
+   },
+   {
+    "name": "Cheerleaders",
+    "room": "375",
+    "phone": "901-678-2317"
+   },
+   {
+    "name": "Clinical Nutrition Program",
+    "room": "161",
+    "phone": "901-678-2989"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "162",
+    "phone": null
+   },
+   {
+    "name": "Dietetics",
+    "room": "106",
+    "phone": "901-678-3110"
+   },
+   {
+    "name": "Exercise and Sport Sciences Laboratory",
+    "room": "171",
+    "phone": "901-678-5388"
+   },
+   {
+    "name": "Exercise Biochemistry Laboratory",
+    "room": "135",
+    "phone": "901-678-2898"
+   },
+   {
+    "name": "Exercise, Sport and Movement Sciences",
+    "room": "106",
+    "phone": "901-678-4648"
+   },
+   {
+    "name": "Fitness and Nutritional Assessments",
+    "room": "171",
+    "phone": "901-678-5388"
+   },
+   {
+    "name": "Food Systems Management",
+    "room": null,
+    "phone": "901-678-3107"
+   },
+   {
+    "name": "General Education Fitness and Wellness",
+    "room": "306",
+    "phone": "901-678-5003"
+   },
+   {
+    "name": "General Education Physical Activity",
+    "room": "367",
+    "phone": "901-678-5269"
+   },
+   {
+    "name": "Graduate Academic Coordinator",
+    "room": "308",
+    "phone": "901-678-3473"
+   },
+   {
+    "name": "Human Movement Education",
+    "room": "368",
+    "phone": "901-678-4986"
+   },
+   {
+    "name": "Human Movement Sciences and Education, Department of",
+    "room": "106",
+    "phone": "901-678-4165"
+   },
+   {
+    "name": "Laboratory for Exercise and Skeletal Health",
+    "room": "123",
+    "phone": "901-678-4435"
+   },
+   {
+    "name": "Motor Behavior Laboratory",
+    "room": "131",
+    "phone": "901-678-5098"
+   },
+   {
+    "name": "Musculoskeletal Dynamics Laboratory",
+    "room": "171",
+    "phone": "901-678-5388"
+   },
+   {
+    "name": "Pom Pon Squad",
+    "room": "377",
+    "phone": "901-678-2317"
+   },
+   {
+    "name": "Racquetball Team - Coach",
+    "room": "377",
+    "phone": "901-678-1458"
+   },
+   {
+    "name": "Recreation, Leisure and Sport Sciences",
+    "room": "204A",
+    "phone": "901-678-3476"
+   },
+   {
+    "name": "School of Health Studies",
+    "room": "106",
+    "phone": "901-678-4165"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "110",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "170",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "339",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "341",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "343",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Sport and Exercise Psychology Laboratory",
+    "room": "158",
+    "phone": "901-678-2228"
+   },
+   {
+    "name": "Sport and Leisure Commerce, Bureau of",
+    "room": "204",
+    "phone": "901-678-4556"
+   },
+   {
+    "name": "Sport Performance and Health Consulting Center (SPAHCC)",
+    "room": "161",
+    "phone": "901-678-1547"
+   },
+   {
+    "name": "Trainer - Women",
+    "room": "135",
+    "phone": "901-678-2340"
+   },
+   {
+    "name": "Undergraduate Academic Coordinator",
+    "room": "108B1",
+    "phone": "901-678-5037"
+   },
+   {
+    "name": "Urban Youth Wellness Institute",
+    "room": "275",
+    "phone": "901-678-4953"
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "name": "The Fogelman College of Bus & Econ Admin Bldg",
+  "listName": "Fogelman College of Bus & Econ Admin Bldg",
+  "abbr": "FAB",
+  "address": "3675 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/fab.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/35",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/35/int",
+  "departments": [
+   {
+    "name": "Accountancy, School of",
+    "room": "200",
+    "phone": "901-678-4569"
+   },
+   {
+    "name": "Advising, Masters",
+    "room": "101",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Advising, Undergraduate",
+    "room": "114",
+    "phone": "901-678-2855"
+   },
+   {
+    "name": "Assoc. Dean - Academic Programs",
+    "room": "426",
+    "phone": "901-678-5250"
+   },
+   {
+    "name": "Assoc. Dean - Administration and External Affairs",
+    "room": "426",
+    "phone": "901-678-5402"
+   },
+   {
+    "name": "Business Administration, College of",
+    "room": "432",
+    "phone": "901-678-2432"
+   },
+   {
+    "name": "Business and Economics Advising Center",
+    "room": "114",
+    "phone": "901-678-2855"
+   },
+   {
+    "name": "Business and Economics, Fogelman College of",
+    "room": "432",
+    "phone": "901-678-2432"
+   },
+   {
+    "name": "Business Education and Office Management",
+    "room": "202",
+    "phone": "901-678-2466"
+   },
+   {
+    "name": "Business Graduate Studies",
+    "room": "101",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Business Manager",
+    "room": "426",
+    "phone": "901-678-2457"
+   },
+   {
+    "name": "Dean - Business Administration",
+    "room": "432",
+    "phone": "901-678-2432"
+   },
+   {
+    "name": "Dean - Fogelman College of Business and Economics",
+    "room": "432",
+    "phone": "901-678-3633"
+   },
+   {
+    "name": "Director, Undergraduate",
+    "room": "218",
+    "phone": "901-678-4550"
+   },
+   {
+    "name": "Economic Club",
+    "room": "429",
+    "phone": "901-678-2443"
+   },
+   {
+    "name": "Economics",
+    "room": "400",
+    "phone": "901-678-2785"
+   },
+   {
+    "name": "Finance, Insurance, and Real Estate, Department of",
+    "room": "402",
+    "phone": "901-678-5930"
+   },
+   {
+    "name": "Graduate Analyst",
+    "room": "114",
+    "phone": "901-678-2859"
+   },
+   {
+    "name": "Graduate Analyst, Masters",
+    "room": "101",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Graduate Programs - Business",
+    "room": "101",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Graduate Programs Manager, Masters",
+    "room": "101",
+    "phone": "901-678-4866"
+   },
+   {
+    "name": "Graduate Studies - Business",
+    "room": "101",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Graduation Analyst - Business",
+    "room": "114",
+    "phone": "901-678-2855"
+   },
+   {
+    "name": "Honors Program - Business",
+    "room": "114",
+    "phone": "901-678-4635"
+   },
+   {
+    "name": "International Business Program (Undergraduate)",
+    "room": "114",
+    "phone": "901-678-2855"
+   },
+   {
+    "name": "Internship Program - Undergraduate",
+    "room": "208",
+    "phone": "901-678-3905"
+   },
+   {
+    "name": "Management",
+    "room": "202",
+    "phone": "901-678-4551"
+   },
+   {
+    "name": "Management Information Systems",
+    "room": "300",
+    "phone": "901-678-4613"
+   },
+   {
+    "name": "Marketing",
+    "room": "302",
+    "phone": "901-678-2464"
+   },
+   {
+    "name": "Ph.D. in Business Administration Program",
+    "room": "426",
+    "phone": "901-678-5250"
+   },
+   {
+    "name": "Supply Chain Management",
+    "room": "302",
+    "phone": "901-678-2667"
+   },
+   {
+    "name": "Undergraduate Student Services - Business",
+    "room": null,
+    "phone": "N/A"
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "name": "The Fogelman College of Bus & Econ Classroom Bldg",
+  "listName": "Fogelman College of Bus & Econ Classroom Bldg",
+  "abbr": "FCB",
+  "address": "3665 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/fcb.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/36",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/36/int",
+  "departments": [
+   {
+    "name": "Business Learning Center (BLC)",
+    "room": "256",
+    "phone": "901-678-3912"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "100",
+    "phone": null
+   },
+   {
+    "name": "Computer Support - Business and Economics",
+    "room": "372",
+    "phone": "901-678-4658"
+   },
+   {
+    "name": "Executive MBA Program",
+    "room": "357",
+    "phone": "901-678-3721"
+   },
+   {
+    "name": "Healthcare Economics, Center for",
+    "room": "315",
+    "phone": "901-678-3565"
+   },
+   {
+    "name": "Learning Link / Distance Learning",
+    "room": "268",
+    "phone": "901-678-3807"
+   },
+   {
+    "name": "Learning Link / Distance Learning",
+    "room": "268",
+    "phone": "901-678-5376"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "377",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Computer Lab - Accountancy",
+    "room": "267",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Accountancy",
+    "room": "267",
+    "phone": "901-678-5131"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "265",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "265",
+    "phone": "901-678-2781"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "265",
+    "phone": "901-678-4230"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "361",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "361",
+    "phone": "901-678-2781"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "361",
+    "phone": "901-678-4230"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "373",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "373",
+    "phone": "901-678-2781"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "373",
+    "phone": "901-678-4230"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Business",
+    "room": "118",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Business",
+    "room": "118",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Business",
+    "room": "128",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Business",
+    "room": "128",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "Tutoring for Accounting, Statistics, and Finance",
+    "room": "256",
+    "phone": "901-678-3912"
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "name": "Hayden Hall",
+  "listName": "Hayden Hall",
+  "abbr": "HH",
+  "address": "3795 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-3410",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/hh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/39",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/39/int",
+  "departments": [
+   {
+    "name": "Administration - Military Science",
+    "room": "123E",
+    "phone": "901-678-2933"
+   },
+   {
+    "name": "Admissions Office - Air Force",
+    "room": "118",
+    "phone": "901-678-3058"
+   },
+   {
+    "name": "Aerospace Studies",
+    "room": "118",
+    "phone": "901-678-2681"
+   },
+   {
+    "name": "Air Force ROTC",
+    "room": "118",
+    "phone": "901-678-2681"
+   },
+   {
+    "name": "Army ROTC",
+    "room": "123A",
+    "phone": "901-678-2933"
+   },
+   {
+    "name": "Arnold Air Society",
+    "room": "207",
+    "phone": "901-678-2683"
+   },
+   {
+    "name": "Cadet Group Headquarters",
+    "room": "207",
+    "phone": "901-678-2683"
+   },
+   {
+    "name": "Chairman - Military Science",
+    "room": "223D",
+    "phone": "901-678-4025"
+   },
+   {
+    "name": "Chief Instructor",
+    "room": "223A",
+    "phone": "901-678-2583"
+   },
+   {
+    "name": "Enrollment",
+    "room": "123A",
+    "phone": "901-678-2934"
+   },
+   {
+    "name": "Gold Bar Recruiter",
+    "room": "124C",
+    "phone": null
+   },
+   {
+    "name": "Military Science",
+    "room": "123A",
+    "phone": "901-678-2933"
+   },
+   {
+    "name": "Naval ROTC",
+    "room": "120A",
+    "phone": "901-678-2370"
+   },
+   {
+    "name": "Professor of Aerospace Studies",
+    "room": "118C",
+    "phone": "901-678-3055"
+   },
+   {
+    "name": "Scholarships - Military Science",
+    "room": "123A",
+    "phone": "901-678-2934"
+   },
+   {
+    "name": "Secretary - Records",
+    "room": "123E",
+    "phone": "901-678-2933"
+   },
+   {
+    "name": "SMP Coordinator",
+    "room": null,
+    "phone": "901-678-2934"
+   },
+   {
+    "name": "Supply - Military Science",
+    "room": null,
+    "phone": "901-678-4026"
+   },
+   {
+    "name": "Training",
+    "room": "223B",
+    "phone": "901-678-4019"
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "name": "Hudson Health Center",
+  "listName": "Health Center, Hudson",
+  "abbr": "HC",
+  "address": "3770 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-3320",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/hc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/42",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/42/int",
+  "departments": [
+   {
+    "name": "Health Services Research, Center for",
+    "room": "200",
+    "phone": "901-678-2794"
+   },
+   {
+    "name": "Insurance / Students",
+    "room": null,
+    "phone": "901-678-2287"
+   },
+   {
+    "name": "Nursing Health Assessment Lab",
+    "room": "300",
+    "phone": "901-678-2220"
+   },
+   {
+    "name": "Nursing Simulation Lab",
+    "room": "111",
+    "phone": "901-678-1410"
+   },
+   {
+    "name": "Nursing Skills Lab",
+    "room": "108",
+    "phone": "901-678-1789"
+   },
+   {
+    "name": "Student Health Services",
+    "room": "200",
+    "phone": "901-678-2287"
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "name": "Ray L. Herzog Building",
+  "listName": "Herzog Building, Ray L.",
+  "abbr": "HB",
+  "address": "3750 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-3310",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/hb.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/40",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/40/int",
+  "departments": [
+   {
+    "name": "Arch. Designer",
+    "room": "309",
+    "phone": "901-678-2339"
+   },
+   {
+    "name": "Assoc. Director - Physical Plant",
+    "room": null,
+    "phone": "901-678-5522"
+   },
+   {
+    "name": "Asst. Director - Business Operations",
+    "room": null,
+    "phone": "901-678-2656"
+   },
+   {
+    "name": "Asst. Director - Custodial and Landscape Service",
+    "room": null,
+    "phone": "N/A"
+   },
+   {
+    "name": "Asst. Vice President - Campus Planning and Design",
+    "room": "305",
+    "phone": "901-678-2619"
+   },
+   {
+    "name": "Asst. Vice President - Physical Plant",
+    "room": "209",
+    "phone": "901-678-2077"
+   },
+   {
+    "name": "Campus Landscape",
+    "room": "309",
+    "phone": "901-678-2824"
+   },
+   {
+    "name": "Campus Planning and Design",
+    "room": "309",
+    "phone": "901-678-2302"
+   },
+   {
+    "name": "Carpenter Shop",
+    "room": null,
+    "phone": "901-678-2784"
+   },
+   {
+    "name": "Construction Coordinator",
+    "room": null,
+    "phone": "901-678-2502"
+   },
+   {
+    "name": "Construction Inspection",
+    "room": null,
+    "phone": "901-678-2503"
+   },
+   {
+    "name": "Custodial Services Supervisors",
+    "room": null,
+    "phone": "901-678-2415"
+   },
+   {
+    "name": "Custodial Services Supervisors",
+    "room": null,
+    "phone": "901-678-5711"
+   },
+   {
+    "name": "Director - Engineering and Crafts",
+    "room": null,
+    "phone": "901-678-5522"
+   },
+   {
+    "name": "Electrical Shop",
+    "room": null,
+    "phone": "901-678-2798"
+   },
+   {
+    "name": "Electronics",
+    "room": null,
+    "phone": "901-678-2829"
+   },
+   {
+    "name": "Employee Training Office",
+    "room": null,
+    "phone": "901-678-2695"
+   },
+   {
+    "name": "Energy Conservation",
+    "room": null,
+    "phone": "901-678-2412"
+   },
+   {
+    "name": "Facilities Operations",
+    "room": null,
+    "phone": "901-678-2699"
+   },
+   {
+    "name": "Facilities Operations",
+    "room": null,
+    "phone": "901-678-2075"
+   },
+   {
+    "name": "Housekeeping Supervisors",
+    "room": "218",
+    "phone": "901-678-2264"
+   },
+   {
+    "name": "Housekeeping Supervisors",
+    "room": "218",
+    "phone": "901-678-2136"
+   },
+   {
+    "name": "Housekeeping Supervisors",
+    "room": "218",
+    "phone": "901-678-2415"
+   },
+   {
+    "name": "HVAC Shop",
+    "room": null,
+    "phone": "901-678-2791"
+   },
+   {
+    "name": "Interior Design",
+    "room": "309",
+    "phone": "901-678-2449"
+   },
+   {
+    "name": "Landscape Designer",
+    "room": "309",
+    "phone": "901-678-1732"
+   },
+   {
+    "name": "Lock Shop",
+    "room": null,
+    "phone": "901-678-2788"
+   },
+   {
+    "name": "Maintenance - Physical Plant",
+    "room": null,
+    "phone": "901-678-2699"
+   },
+   {
+    "name": "Motor Pool",
+    "room": null,
+    "phone": "901-678-3672"
+   },
+   {
+    "name": "Pest Control",
+    "room": null,
+    "phone": "901-678-4221"
+   },
+   {
+    "name": "Physical Plant",
+    "room": "208",
+    "phone": "901-678-2411"
+   },
+   {
+    "name": "Physical Plant",
+    "room": "208",
+    "phone": "901-678-2075"
+   },
+   {
+    "name": "Plumbing Shop",
+    "room": null,
+    "phone": "901-678-3605"
+   },
+   {
+    "name": "Recycling",
+    "room": null,
+    "phone": "901-678-5121"
+   },
+   {
+    "name": "Rental Property",
+    "room": null,
+    "phone": "901-678-2580"
+   },
+   {
+    "name": "Safety Specialist",
+    "room": null,
+    "phone": "901-678-5253"
+   },
+   {
+    "name": "Signage",
+    "room": "309",
+    "phone": "901-678-5058"
+   },
+   {
+    "name": "Staff Architect",
+    "room": "309",
+    "phone": "901-678-2136"
+   },
+   {
+    "name": "Supply and Central Receiving - Physical Plant",
+    "room": "230",
+    "phone": "901-678-2803"
+   },
+   {
+    "name": "Supply and Central Receiving - Physical Plant",
+    "room": "230",
+    "phone": "901-678-2803"
+   },
+   {
+    "name": "Work Control Desk",
+    "room": "218",
+    "phone": "901-678-2699"
+   },
+   {
+    "name": "Work Control Desk",
+    "room": "218",
+    "phone": "901-678-2705"
+   },
+   {
+    "name": "Work Order Request Query System (WORQ)",
+    "room": null,
+    "phone": null
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "name": "Honors Hall",
+  "listName": "Honors Hall",
+  "abbr": "HON",
+  "address": "425 Patterson Street",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/honors-hall.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/186",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/186/int",
+  "departments": [
+   {
+    "name": "Honors Program, Helen Hardin",
+    "room": null,
+    "phone": "901-678-2690"
+   },
+   {
+    "name": "National Student Exchange",
+    "room": null,
+    "phone": "901-678-3084"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Honors",
+    "room": null,
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Honors",
+    "room": null,
+    "phone": "901-678-2690"
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "name": "Information Hub",
+  "listName": "Information Hub",
+  "abbr": null,
+  "address": "3641 Central Ave",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/234",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/234/int",
+  "departments": []
+ },
+ {
+  "id": 63,
+  "name": "International Center",
+  "listName": "International Center",
+  "abbr": "IC",
+  "address": "384 Patterson Street",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/pan.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/63",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/63/int",
+  "departments": [
+   {
+    "name": "CTL Training Room",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "CTL Training Room",
+    "room": "100",
+    "phone": "901-678-4191"
+   },
+   {
+    "name": "Smart Technology Services (STS)",
+    "room": "104",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Study Abroad Program",
+    "room": "104",
+    "phone": "901-678-2814"
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "name": "Jewish Student Union",
+  "listName": "Jewish Student Union",
+  "abbr": "5",
+  "address": "3581 Midland Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/jewish.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/91",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/91/int",
+  "departments": [
+   {
+    "name": "Jewish Student Union",
+    "room": null,
+    "phone": "901-452-2453"
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "name": "Johnson Hall",
+  "listName": "Johnson Hall",
+  "abbr": "JH",
+  "address": "488 Patterson Street",
+  "cityLine": "Memphis, TN 38152-3430",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/jn.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/46",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/46/int",
+  "departments": [
+   {
+    "name": "Earth Sciences, Department of",
+    "room": "G-10",
+    "phone": "901-678-2177"
+   },
+   {
+    "name": "Geographic Info. Systems and Remote Sensing Lab",
+    "room": "223",
+    "phone": "901-678-2238"
+   },
+   {
+    "name": "Geography - Earth Sciences",
+    "room": "G-10",
+    "phone": "901-678-2177"
+   },
+   {
+    "name": "Process Improvement",
+    "room": "005",
+    "phone": "901-678-2213"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "219",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "219",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "219",
+    "phone": "901-678-3326"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "219",
+    "phone": "901-678-4754"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "219",
+    "phone": "901-678-4943"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "110",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "110",
+    "phone": "901-678-2515"
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "name": "Jones Hall",
+  "listName": "Jones Hall",
+  "abbr": "JO",
+  "address": "3706 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-3380",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/jo.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/47",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/47/int",
+  "departments": [
+   {
+    "name": "Architecture, Department of",
+    "room": "404",
+    "phone": "901-678-2724"
+   },
+   {
+    "name": "Chinese Department",
+    "room": "215",
+    "phone": "901-678-3146"
+   },
+   {
+    "name": "Classic Languages",
+    "room": "108I",
+    "phone": "901-678-3155"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "220",
+    "phone": null
+   },
+   {
+    "name": "Director - Network Services",
+    "room": "101",
+    "phone": "901-678-2924"
+   },
+   {
+    "name": "French Department",
+    "room": "253C",
+    "phone": "901-678-2507"
+   },
+   {
+    "name": "German Department",
+    "room": "233A",
+    "phone": "901-678-4094"
+   },
+   {
+    "name": "Interior Architecture - Architecture",
+    "room": "404",
+    "phone": "901-678-2724"
+   },
+   {
+    "name": "Italian Department",
+    "room": "108J",
+    "phone": "901-678-2504"
+   },
+   {
+    "name": "Japanese Department",
+    "room": "230A",
+    "phone": "901-678-3163"
+   },
+   {
+    "name": "Language Placement Exam",
+    "room": "220",
+    "phone": "901-678-2507"
+   },
+   {
+    "name": "Language Placement Exam",
+    "room": "220",
+    "phone": "901-678-1419"
+   },
+   {
+    "name": "Network Operations Center",
+    "room": "101",
+    "phone": "901-678-3862"
+   },
+   {
+    "name": "Network Services",
+    "room": "101",
+    "phone": "901-678-2999"
+   },
+   {
+    "name": "Printmaking",
+    "room": null,
+    "phone": "901-678-2216"
+   },
+   {
+    "name": "Russian Department",
+    "room": "108H",
+    "phone": "901-678-2507"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "301",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "303",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "307",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "407",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "309",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "311",
+    "phone": null
+   },
+   {
+    "name": "Spanish - Graduate",
+    "room": "259",
+    "phone": "901-678-2507"
+   },
+   {
+    "name": "Spanish - Undergraduate",
+    "room": "108H",
+    "phone": "901-678-4273"
+   },
+   {
+    "name": "Telecommunications",
+    "room": "101",
+    "phone": "901-678-2999"
+   },
+   {
+    "name": "University Operator",
+    "room": "101",
+    "phone": "901-678-2000"
+   },
+   {
+    "name": "Visual Resources Foundations",
+    "room": "220",
+    "phone": "901-678-2938"
+   },
+   {
+    "name": "World Languages and Literatures, Department of",
+    "room": "108",
+    "phone": "901-678-2507"
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "name": "Kemmons Wilson School of Hospitality & Resort Mgt",
+  "listName": "Kemmons Wilson School of Hospitality & Resort Mgt",
+  "abbr": "WS",
+  "address": "3700 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ws.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/85",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/85/int",
+  "departments": [
+   {
+    "name": "Kemmons Wilson School of Hospitality and Resort Management",
+    "room": "140D",
+    "phone": "901-678-8021"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "148",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "148",
+    "phone": "901-678-2781"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Business",
+    "room": "148",
+    "phone": "901-678-4230"
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "name": "Life Sciences Building",
+  "listName": "Life Sciences Building",
+  "abbr": "LS",
+  "address": "3774 Walker Avenue",
+  "cityLine": "Memphis, TN 38152-3560",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ls.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/51",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/51/int",
+  "departments": [
+   {
+    "name": "Admin. Asst.",
+    "room": "201",
+    "phone": "901-678-4469"
+   },
+   {
+    "name": "Assoc. Director - Genomic Research",
+    "room": "537",
+    "phone": "901-678-4459"
+   },
+   {
+    "name": "Biological Sciences, Department of",
+    "room": "201",
+    "phone": "901-678-2581"
+   },
+   {
+    "name": "Christian Faculty / Staff Fellowship",
+    "room": "319",
+    "phone": "901-678-4468"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "237",
+    "phone": null
+   },
+   {
+    "name": "Coordinator - Integrated Microscopy Center",
+    "room": "101",
+    "phone": "901-678-2034"
+   },
+   {
+    "name": "Director - Genomic Research",
+    "room": "423",
+    "phone": "901-678-8391"
+   },
+   {
+    "name": "Director - Integrated Microscopy Center",
+    "room": "107",
+    "phone": "901-678-3929"
+   },
+   {
+    "name": "DNA Laboratory",
+    "room": "423",
+    "phone": "901-678-2181"
+   },
+   {
+    "name": "DNA Laboratory",
+    "room": "505",
+    "phone": "901-678-2181"
+   },
+   {
+    "name": "Electron Microscopy, Center for",
+    "room": "101",
+    "phone": "901-678-2034"
+   },
+   {
+    "name": "Graduate Studies and Research Coordinator",
+    "room": null,
+    "phone": "901-678-4459"
+   },
+   {
+    "name": "Greenhouse - Microbiology and Molecular Cell Science",
+    "room": "537",
+    "phone": "901-678-4448"
+   },
+   {
+    "name": "Integrated Microscopy Center (IMC)",
+    "room": "101",
+    "phone": "901-678-2034"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "207",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "207",
+    "phone": "901-678-2515"
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "name": "Barbara K. Lipman Early Childhood School & Res Inst",
+  "listName": "Lipman Early Childhood School & Res Inst, Barbara K.",
+  "abbr": "LIP",
+  "address": "3771 Poplar Avenue",
+  "cityLine": "Memphis, TN 38152-3040",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/lip.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/52",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/52/int",
+  "departments": [
+   {
+    "name": "Director - Lipman Early Childhood School and Research Institute, Barbara K.",
+    "room": null,
+    "phone": "901-678-3667"
+   },
+   {
+    "name": "Lipman Early Childhood School and Research Institute, Barbara K.",
+    "room": null,
+    "phone": "901-678-2120"
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "name": "Living Learning Residence Complex",
+  "listName": "Living Learning Residence Complex",
+  "abbr": "LLC",
+  "address": "446 Patterson Street",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/living-learning-complex.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/83",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/83/int",
+  "departments": [
+   {
+    "name": "Asst Area Coordinator",
+    "room": null,
+    "phone": "901-678-5727"
+   },
+   {
+    "name": "Living Learning Complex Desk",
+    "room": null,
+    "phone": "901-678-5726"
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "name": "Manning Hall",
+  "listName": "Manning Hall",
+  "abbr": "MN",
+  "address": "3744 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-3390",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/mn.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/53",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/53/int",
+  "departments": [
+   {
+    "name": "Academic Internships",
+    "room": "406A",
+    "phone": "901-678-3102"
+   },
+   {
+    "name": "Admin. Secretary - Anthropology",
+    "room": "316",
+    "phone": "901-678-4283"
+   },
+   {
+    "name": "Anthropological Research Center",
+    "room": "316",
+    "phone": "901-678-2080"
+   },
+   {
+    "name": "Anthropology, Department of",
+    "room": "316",
+    "phone": "901-678-2080"
+   },
+   {
+    "name": "Archaeology Lab",
+    "room": "322",
+    "phone": "901-678-2618"
+   },
+   {
+    "name": "Archaeology Lab",
+    "room": "322",
+    "phone": "901-678-5276"
+   },
+   {
+    "name": "Asst. to Chair - Anthropology",
+    "room": "313",
+    "phone": "901-678-3329"
+   },
+   {
+    "name": "Chairman - Anthropology",
+    "room": "316",
+    "phone": "901-678-3330"
+   },
+   {
+    "name": "Chairman - Physics",
+    "room": "216",
+    "phone": "901-678-2620"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "407",
+    "phone": null
+   },
+   {
+    "name": "Computer Lab",
+    "room": "430",
+    "phone": null
+   },
+   {
+    "name": "Computer Lab",
+    "room": "432",
+    "phone": null
+   },
+   {
+    "name": "Consumer Science and Education",
+    "room": "404",
+    "phone": "901-678-2301"
+   },
+   {
+    "name": "Director - Academic Internships",
+    "room": "404",
+    "phone": "901-678-3102"
+   },
+   {
+    "name": "Family and Consumer Sciences",
+    "room": "404",
+    "phone": "901-678-2301"
+   },
+   {
+    "name": "Graduate Advisor - Physics",
+    "room": "216",
+    "phone": "901-678-3115"
+   },
+   {
+    "name": "Industry / University Center for Biosurfaces (IUCB)",
+    "room": "216",
+    "phone": "901-678-2620"
+   },
+   {
+    "name": "Legal Studies",
+    "room": "400G",
+    "phone": "901-678-2153"
+   },
+   {
+    "name": "Marketing Education",
+    "room": "404",
+    "phone": "901-678-4952"
+   },
+   {
+    "name": "Master of Arts in Liberal Studies",
+    "room": null,
+    "phone": "901-678-2716"
+   },
+   {
+    "name": "Merchandising - Fashion",
+    "room": "424",
+    "phone": "901-678-3111"
+   },
+   {
+    "name": "Merchandising - Home Furnishings",
+    "room": "400D",
+    "phone": "901-678-3103"
+   },
+   {
+    "name": "Physics, Department of",
+    "room": "216",
+    "phone": "901-678-2410"
+   },
+   {
+    "name": "The National Society of Black Engineers",
+    "room": "216",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "214",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "214",
+    "phone": "901-678-4943"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "214",
+    "phone": "901-678-3326"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "214",
+    "phone": "901-678-4754"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "407",
+    "phone": "901-678-4754"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "407",
+    "phone": "901-678-3326"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "407",
+    "phone": "901-678-4943"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Arts and Sciences",
+    "room": "407",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "201",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "201",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "318",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "318",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "417",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "417",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Undergraduate Advisor - Physics",
+    "room": "216",
+    "phone": "901-678-2419"
+   },
+   {
+    "name": "Voluntary Action Research, Center for",
+    "room": "319",
+    "phone": "901-678-5307"
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "name": "McCord Hall",
+  "listName": "McCord Hall",
+  "abbr": "MC",
+  "address": "3790 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-3330",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/mc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/54",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/54/int",
+  "departments": [
+   {
+    "name": "Social Work, School of",
+    "room": "208",
+    "phone": "901-678-2616"
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "name": "Ned R. McWherter Library",
+  "listName": "McWherter Library, Ned R.",
+  "abbr": "ML",
+  "address": "3785 Norriswood Avenue",
+  "cityLine": "Memphis, TN 38152-3250",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ml.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/55",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/55/int",
+  "departments": [
+   {
+    "name": "Acquisitions",
+    "room": "303",
+    "phone": "901-678-2203"
+   },
+   {
+    "name": "Assoc. Dean - Libraries",
+    "room": "203",
+    "phone": "901-678-4482"
+   },
+   {
+    "name": "Cataloging",
+    "room": "303",
+    "phone": "901-678-2214"
+   },
+   {
+    "name": "Circulation",
+    "room": null,
+    "phone": "901-678-2205"
+   },
+   {
+    "name": "Classroom",
+    "room": "226",
+    "phone": null
+   },
+   {
+    "name": "Collection Department",
+    "room": null,
+    "phone": "901-678-8244"
+   },
+   {
+    "name": "Dean - Libraries",
+    "room": "203",
+    "phone": "901-678-2201"
+   },
+   {
+    "name": "Einstein Bros Bagels",
+    "room": null,
+    "phone": "901-678-5365"
+   },
+   {
+    "name": "Friends of Libraries",
+    "room": "126",
+    "phone": "901-678-2209"
+   },
+   {
+    "name": "Government Publications",
+    "room": "107",
+    "phone": "901-678-2206"
+   },
+   {
+    "name": "Inter-Library Loan",
+    "room": "204",
+    "phone": "901-678-2262"
+   },
+   {
+    "name": "Libraries, University",
+    "room": null,
+    "phone": "901-678-2205"
+   },
+   {
+    "name": "Libraries, University - Hours",
+    "room": null,
+    "phone": "901-678-8240"
+   },
+   {
+    "name": "Library Systems",
+    "room": "309",
+    "phone": "901-678-2356"
+   },
+   {
+    "name": "Periodicals / Microforms",
+    "room": "200D",
+    "phone": "901-678-2204"
+   },
+   {
+    "name": "Reference",
+    "room": "110",
+    "phone": "901-678-2208"
+   },
+   {
+    "name": "Service Desk",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Service Desk",
+    "room": "100",
+    "phone": "901-678-8110"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "225",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Special Collections",
+    "room": "404",
+    "phone": "901-678-2210"
+   },
+   {
+    "name": "Super Lab",
+    "room": "107",
+    "phone": null
+   },
+   {
+    "name": "Super Lab",
+    "room": "110",
+    "phone": null
+   },
+   {
+    "name": "Super Lab",
+    "room": "200",
+    "phone": null
+   },
+   {
+    "name": "Super Lab",
+    "room": "300",
+    "phone": null
+   },
+   {
+    "name": "Super Lab",
+    "room": "400",
+    "phone": null
+   },
+   {
+    "name": "Systems Help Desk",
+    "room": "309",
+    "phone": "901-678-2356"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Adaptive Technology",
+    "room": "300",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Adaptive Technology",
+    "room": "300",
+    "phone": "901-678-2880"
+   },
+   {
+    "name": "TigerLAN Superlab",
+    "room": "100",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Superlab",
+    "room": "100",
+    "phone": "901-678-4386"
+   },
+   {
+    "name": "Training Center",
+    "room": "225",
+    "phone": "901-678-8202"
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "name": "Edward J. Meeman Journalism Building",
+  "listName": "Meeman Journalism Building, Edward J.",
+  "abbr": "MJ",
+  "address": "3711 Veterans Avenue",
+  "cityLine": "Memphis, TN 38152-3290",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/mj.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/56",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/56/int",
+  "departments": [
+   {
+    "name": "Advertising",
+    "room": "113",
+    "phone": "901-678-2191"
+   },
+   {
+    "name": "Chairman - Journalism",
+    "room": "300",
+    "phone": "901-678-2402"
+   },
+   {
+    "name": "College Media Advisors Office",
+    "room": "334A",
+    "phone": "901-678-4798"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "220C",
+    "phone": null
+   },
+   {
+    "name": "Desoto Office (Yearbook)",
+    "room": "113",
+    "phone": "901-678-2194"
+   },
+   {
+    "name": "Editorial",
+    "room": "210",
+    "phone": "901-678-2192"
+   },
+   {
+    "name": "Editorial",
+    "room": "210",
+    "phone": "901-678-2193"
+   },
+   {
+    "name": "Journalism, Department of",
+    "room": "300",
+    "phone": "901-678-2401"
+   },
+   {
+    "name": "Photography - Art Department",
+    "room": null,
+    "phone": "901-678-2925"
+   },
+   {
+    "name": "Public Relations Student Society of America (PRSSA)",
+    "room": "300",
+    "phone": "901-678-2401"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "106",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "112",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "212",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "202",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "206",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "208",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "212",
+    "phone": null
+   },
+   {
+    "name": "The Daily Helmsman (Newspaper)",
+    "room": "113",
+    "phone": "901-678-2191"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Communication and Fine Arts",
+    "room": "320",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Computer Lab - Communication and Fine Arts",
+    "room": "320",
+    "phone": "901-678-4396"
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "name": "Mitchell Hall",
+  "listName": "Mitchell Hall",
+  "abbr": "MI",
+  "address": "3705 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-3450",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/mi.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/58",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/58/int",
+  "departments": [
+   {
+    "name": "Academic Enhancement Learning Center (AEC)",
+    "room": "207",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Academic Enhancement Learning Center (AEC)",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Chairman - History",
+    "room": "219",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "College Vocabulary",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Critical Thinking / Reading",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Director - Graduate Studies, History",
+    "room": "131",
+    "phone": "901-678-3385"
+   },
+   {
+    "name": "Director - Oral History",
+    "room": "213",
+    "phone": "901-678-2524"
+   },
+   {
+    "name": "Director - Undergraduate Studies",
+    "room": "139",
+    "phone": "901-678-3392"
+   },
+   {
+    "name": "Educational Support Program",
+    "room": "217",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "First Scholars® Program",
+    "room": "301",
+    "phone": "901-678-6041"
+   },
+   {
+    "name": "Foreign Language Tutoring",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "HERC Lab",
+    "room": "147",
+    "phone": "N/A"
+   },
+   {
+    "name": "History, Department of",
+    "room": "219",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "Oral History Research Office",
+    "room": "213",
+    "phone": "901-678-2524"
+   },
+   {
+    "name": "Science Learning Center",
+    "room": "217",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Spanish Tutoring",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Study Skills for the Serious Student",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Supplemental Instruction",
+    "room": "217",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Test Preparation",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "200",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Arts and Sciences",
+    "room": "200",
+    "phone": "901-678-2515"
+   },
+   {
+    "name": "Time Management",
+    "room": "207",
+    "phone": "901-678-5226"
+   },
+   {
+    "name": "Tutor Training",
+    "room": "217",
+    "phone": "901-678-2704"
+   },
+   {
+    "name": "Tutor: Individuals and Groups",
+    "room": "217",
+    "phone": "901-678-5226"
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "name": "Music Building",
+  "listName": "Music Building",
+  "abbr": "MU",
+  "address": "3775 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/mu.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/59",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/59/int",
+  "departments": [
+   {
+    "name": "Admissions, Graduate",
+    "room": null,
+    "phone": "901-678-3532"
+   },
+   {
+    "name": "Admissions, Undergraduate",
+    "room": null,
+    "phone": "901-678-3766"
+   },
+   {
+    "name": "Building Manager",
+    "room": null,
+    "phone": "901-678-2557"
+   },
+   {
+    "name": "Concert and Facilities Scheduling",
+    "room": null,
+    "phone": "901-678-5400"
+   },
+   {
+    "name": "Harris Concert Hall",
+    "room": "101",
+    "phone": "901-678-2541"
+   },
+   {
+    "name": "Music Library",
+    "room": "115",
+    "phone": "901-678-2330"
+   },
+   {
+    "name": "Music, Rudi E. Scheidt School of",
+    "room": "121",
+    "phone": "901-678-2541"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "101",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "103",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "107",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "109",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "113",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "286",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "G6",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "102",
+    "phone": null
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "name": "Muslim Student Union",
+  "listName": "Muslim Student Union",
+  "abbr": null,
+  "address": "3529 Mynders Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/muslim.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/92",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/92/int",
+  "departments": []
+ },
+ {
+  "id": 60,
+  "name": "Mynders Hall",
+  "listName": "Mynders Hall",
+  "abbr": "MY",
+  "address": "445 State Street",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/my.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/60",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/60/int",
+  "departments": [
+   {
+    "name": "Mynders Hall - Front Desk",
+    "room": null,
+    "phone": "N/A"
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "name": "Newport Hall",
+  "listName": "Newport Hall",
+  "abbr": "NH",
+  "address": "610 Goodman Street",
+  "cityLine": "Memphis, TN 38152-3740",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/nh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/61",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/61/int",
+  "departments": [
+   {
+    "name": "Research in Educational Policy / Center of Excellence, Center for",
+    "room": "201",
+    "phone": "901-678-2310"
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "name": "Parking Garage, Deloach",
+  "listName": "Parking Garage, Deloach",
+  "abbr": "PG1",
+  "address": "340 Innovation Drive",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/pg1.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/64",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/64/int",
+  "departments": [
+   {
+    "name": "Garage Attendant",
+    "room": null,
+    "phone": "901-678-5248"
+   },
+   {
+    "name": "Parking Garage",
+    "room": null,
+    "phone": "901-678-5248"
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "name": "Parking Garage, Zach Curlin",
+  "listName": "Parking Garage, Zach Curlin",
+  "abbr": "PG2",
+  "address": "505 Zach H Curlin Street",
+  "cityLine": "Memphis, TN 38152-3500",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/pg2.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/66",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/66/int",
+  "departments": [
+   {
+    "name": "Administration - Police Services",
+    "room": "100",
+    "phone": "901-678-3848"
+   },
+   {
+    "name": "Assoc. Director - Police Services",
+    "room": null,
+    "phone": "901-678-3848"
+   },
+   {
+    "name": "Asst. Manager - Parking Services",
+    "room": null,
+    "phone": "901-678-2212"
+   },
+   {
+    "name": "Commander - Administration",
+    "room": "100",
+    "phone": "901-678-3938"
+   },
+   {
+    "name": "Commander - Uniformed Patrol",
+    "room": "100",
+    "phone": "901-678-3938"
+   },
+   {
+    "name": "Computer Technician",
+    "room": null,
+    "phone": "901-678-2212"
+   },
+   {
+    "name": "Crime Prevention Coordinator",
+    "room": "100",
+    "phone": "901-678-3414"
+   },
+   {
+    "name": "Director - Police Services",
+    "room": null,
+    "phone": "901-678-3848"
+   },
+   {
+    "name": "Emergency Dispatcher",
+    "room": "100",
+    "phone": "901-678-4357"
+   },
+   {
+    "name": "Investigations",
+    "room": "100",
+    "phone": "901-678-3849"
+   },
+   {
+    "name": "Manager - Parking Services",
+    "room": null,
+    "phone": "901-678-2212"
+   },
+   {
+    "name": "Office Coordinator",
+    "room": null,
+    "phone": "901-678-3848"
+   },
+   {
+    "name": "Parking Accountant",
+    "room": null,
+    "phone": "901-678-3845"
+   },
+   {
+    "name": "Parking and Transportation Services",
+    "room": "120",
+    "phone": "901-678-2212"
+   },
+   {
+    "name": "Parking Garage",
+    "room": null,
+    "phone": "901-678-5248"
+   },
+   {
+    "name": "Parking Office Cashier",
+    "room": null,
+    "phone": "901-678-2212"
+   },
+   {
+    "name": "Parking Operations Supervisor",
+    "room": null,
+    "phone": "901-678-3844"
+   },
+   {
+    "name": "Police Services",
+    "room": "100",
+    "phone": "901-678-4357"
+   },
+   {
+    "name": "Police Services, Department of",
+    "room": null,
+    "phone": "901-678-3848"
+   },
+   {
+    "name": "Records - Police Sevices",
+    "room": "100",
+    "phone": "901-678-3942"
+   },
+   {
+    "name": "Secretary - Police Services",
+    "room": null,
+    "phone": "901-678-3942"
+   },
+   {
+    "name": "Shift Supervisors",
+    "room": "100",
+    "phone": "901-678-4335"
+   },
+   {
+    "name": "Tiger Patrol",
+    "room": null,
+    "phone": "901-678-4663"
+   },
+   {
+    "name": "Traffic Appeals - Faculty and Staff",
+    "room": null,
+    "phone": "901-678-2212"
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "name": "Patterson Hall",
+  "listName": "Patterson Hall",
+  "abbr": "PT",
+  "address": "530 Patterson Street",
+  "cityLine": "Memphis, TN 38152-3510",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/pt.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/67",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/67/int",
+  "departments": [
+   {
+    "name": "African-American Literature",
+    "room": "423",
+    "phone": "901-678-4583"
+   },
+   {
+    "name": "Assistant to Chair/Dept Registrar",
+    "room": "469",
+    "phone": "901-678-5438"
+   },
+   {
+    "name": "Assistant to Graduate Studies",
+    "room": "461",
+    "phone": "901-678-1448"
+   },
+   {
+    "name": "Assistant to Undergraduate Studies",
+    "room": "467",
+    "phone": "901-678-4592"
+   },
+   {
+    "name": "BRAIN Center",
+    "room": "123",
+    "phone": "901-678-2731"
+   },
+   {
+    "name": "Chair and Main Office - English",
+    "room": "467",
+    "phone": "901-678-2651"
+   },
+   {
+    "name": "Creative Writing",
+    "room": "429",
+    "phone": "901-678-3602"
+   },
+   {
+    "name": "Daily Press (Dining)",
+    "room": "299G",
+    "phone": null
+   },
+   {
+    "name": "English, Department of",
+    "room": "467",
+    "phone": "901-678-2651"
+   },
+   {
+    "name": "Financial Services",
+    "room": "401C",
+    "phone": "901-678-2254"
+   },
+   {
+    "name": "Honors English Courses",
+    "room": "411",
+    "phone": "901-678-4523"
+   },
+   {
+    "name": "Literature - English",
+    "room": "407",
+    "phone": "901-678-3602"
+   },
+   {
+    "name": "Marketing/Communications",
+    "room": "401B",
+    "phone": "901-678-2164"
+   },
+   {
+    "name": "Mid-South Access Center for Technology (ACT)",
+    "room": "119",
+    "phone": "901-678-1489"
+   },
+   {
+    "name": "Pinch Journal",
+    "room": "435",
+    "phone": null
+   },
+   {
+    "name": "Professional Writing/WRTC",
+    "room": "447",
+    "phone": "901-678-4755"
+   },
+   {
+    "name": "Rehabilitation and Employment Research, Center for",
+    "room": "113",
+    "phone": "901-678-2731"
+   },
+   {
+    "name": "River City Writers' Series",
+    "room": "416",
+    "phone": "901-678-4591"
+   },
+   {
+    "name": "TESOL/Applied Linguistics",
+    "room": "409",
+    "phone": "901-678-3602"
+   },
+   {
+    "name": "Undergraduate Advising - English",
+    "room": "471",
+    "phone": "901-678-4500"
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "name": "Presbyterian Place",
+  "listName": "Presbyterian Place",
+  "abbr": "7",
+  "address": "449 Patterson Street",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/presbyterian.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/94",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/94/int",
+  "departments": [
+   {
+    "name": "Presbyterian Place",
+    "room": null,
+    "phone": "901-323-6226"
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "name": "Printing Services Building",
+  "listName": "Printing Services Building",
+  "abbr": null,
+  "address": "3699 Southern Avenue",
+  "cityLine": "Memphis, TN 38152-3700",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/ps.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/68",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/68/int",
+  "departments": []
+ },
+ {
+  "id": 69,
+  "name": "Psychology Auditorium",
+  "listName": "Psychology Auditorium",
+  "abbr": null,
+  "address": "3710 Veterans Avenue",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/69",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/69/int",
+  "departments": []
+ },
+ {
+  "id": 70,
+  "name": "Psychology Building",
+  "listName": "Psychology Building",
+  "abbr": "PSY",
+  "address": "400 Innovation Drive",
+  "cityLine": "Memphis, TN 38152-3230",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/psy.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/70",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/70/int",
+  "departments": [
+   {
+    "name": "Applied Psychological Research, Center for",
+    "room": "202",
+    "phone": "901-678-4213"
+   },
+   {
+    "name": "Asst. to Chair - Psychology",
+    "room": "201",
+    "phone": "901-678-4699"
+   },
+   {
+    "name": "Behavioral Neuroscience",
+    "room": "412",
+    "phone": "901-678-4213"
+   },
+   {
+    "name": "Chairman - Psychology",
+    "room": "202",
+    "phone": "901-678-2146"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "102",
+    "phone": null
+   },
+   {
+    "name": "Graduate Programs: Director - Clinical Programs",
+    "room": "352",
+    "phone": "901-678-5489"
+   },
+   {
+    "name": "Graduate Programs: Director - Experimental Program",
+    "room": "418",
+    "phone": "901-678-1560"
+   },
+   {
+    "name": "Graduate Programs: Director - School Psychology Program",
+    "room": "115",
+    "phone": "901-678-4676"
+   },
+   {
+    "name": "Graduate Programs: General Master's Program Advisors",
+    "room": "368",
+    "phone": "901-678-2741"
+   },
+   {
+    "name": "Psychological Service Center",
+    "room": "126",
+    "phone": "901-678-2147"
+   },
+   {
+    "name": "Psychology, Department of",
+    "room": "202",
+    "phone": "901-678-2145"
+   },
+   {
+    "name": "Smart Classroom / Lab",
+    "room": "103",
+    "phone": null
+   },
+   {
+    "name": "Smart Classroom / Lab",
+    "room": "219",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "145",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "200",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "200",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "Undergraduate Advising Appointments",
+    "room": "205",
+    "phone": "901-678-2543"
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "name": "R. Brad Martin Wellness Center",
+  "listName": "R. Brad Martin Wellness Center",
+  "abbr": null,
+  "address": "3735 Southern Ave",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/236",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/236/int",
+  "departments": []
+ },
+ {
+  "id": 71,
+  "name": "Rawls Hall",
+  "listName": "Rawls Hall",
+  "abbr": "RH",
+  "address": "415 State Street",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/rh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/71",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/71/int",
+  "departments": [
+   {
+    "name": "Computer Lab",
+    "room": "100",
+    "phone": null
+   },
+   {
+    "name": "Rawls Hall - Front Desk",
+    "room": null,
+    "phone": "901-678-2138"
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "name": "Robison Hall",
+  "listName": "Robison Hall",
+  "abbr": "ROB",
+  "address": "3825 DeSoto Avenue",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/rob.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/73",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/73/int",
+  "departments": [
+   {
+    "name": "Public Health, School of",
+    "room": null,
+    "phone": "901-678-4637"
+   },
+   {
+    "name": "Public Safety Institute",
+    "room": "317",
+    "phone": null
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "name": "Michael D. Rose Theatre Lecture Hall",
+  "listName": "Rose Theatre Lecture Hall, Michael D.",
+  "abbr": "RTH",
+  "address": "470 University",
+  "cityLine": "Memphis, TN 38152-3470",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/rth.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/74",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/74/int",
+  "departments": [
+   {
+    "name": "Directions / Information",
+    "room": null,
+    "phone": "901-678-2041"
+   },
+   {
+    "name": "Manager, Event Support and Services",
+    "room": "102",
+    "phone": "901-678-3091"
+   },
+   {
+    "name": "Sales",
+    "room": null,
+    "phone": "901-678-5000"
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "name": "Scates Hall",
+  "listName": "Scates Hall",
+  "abbr": "SC",
+  "address": "450 University",
+  "cityLine": "Memphis, TN 38152-3400",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/sc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/75",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/75/int",
+  "departments": [
+   {
+    "name": "Administrative Systems",
+    "room": "317",
+    "phone": "901-678-2951"
+   },
+   {
+    "name": "African and African American Studies (AAAS)",
+    "room": "107",
+    "phone": "901-678-3550"
+   },
+   {
+    "name": "Arts and Sciences, College of",
+    "room": "107",
+    "phone": "901-678-3067"
+   },
+   {
+    "name": "Data Administration",
+    "room": "310",
+    "phone": "901-678-4499"
+   },
+   {
+    "name": "Dean - Arts and Sciences",
+    "room": "107",
+    "phone": "901-678-3067"
+   },
+   {
+    "name": "Director - Client Services",
+    "room": "319",
+    "phone": "901-678-2194"
+   },
+   {
+    "name": "Governor's School for International Studies",
+    "room": "107",
+    "phone": "901-678-3550"
+   },
+   {
+    "name": "Graduate Studies and Research - Arts and Sciences",
+    "room": "107",
+    "phone": "901-678-3371"
+   },
+   {
+    "name": "Graduation Analyst - Arts and Sciences",
+    "room": "107",
+    "phone": "901-678-5454"
+   },
+   {
+    "name": "Hooks Institute for Social Change, Benjamin L.",
+    "room": "107",
+    "phone": "901-678-3974"
+   },
+   {
+    "name": "Humanities, Marcus W. Orr Center for the",
+    "room": "107",
+    "phone": "901-678-3550"
+   },
+   {
+    "name": "Interdisciplinary Studies",
+    "room": "107",
+    "phone": "901-678-3550"
+   },
+   {
+    "name": "International Studies",
+    "room": "107",
+    "phone": "901-678-3550"
+   },
+   {
+    "name": "Local Service Provider - Arts and Sciences, College of",
+    "room": "107",
+    "phone": "901-678-3067"
+   },
+   {
+    "name": "Pre-Health Advisor",
+    "room": "107",
+    "phone": "901-678-3373"
+   },
+   {
+    "name": "Pre-Law Advisor",
+    "room": "107",
+    "phone": "901-678-3373"
+   },
+   {
+    "name": "Technology Administrator",
+    "room": "107",
+    "phone": "901-678-4832"
+   },
+   {
+    "name": "Undergraduate Advising",
+    "room": "107",
+    "phone": "901-678-5454"
+   },
+   {
+    "name": "Web and Mobile Services",
+    "room": "309",
+    "phone": "901-678-3876"
+   },
+   {
+    "name": "WebDev - Web Developers",
+    "room": "309",
+    "phone": "901-678-3876"
+   },
+   {
+    "name": "Women's Studies",
+    "room": "107",
+    "phone": "901-678-3550"
+   }
+  ]
+ },
+ {
+  "id": 233,
+  "name": "Scheidt Family Performing Arts Center",
+  "listName": "Scheidt Family Performing Arts Center",
+  "abbr": null,
+  "address": "3800 Central Ave",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/233",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/233/int",
+  "departments": []
+ },
+ {
+  "id": 76,
+  "name": "J. M. Smith Hall",
+  "listName": "Smith Hall, J.M.",
+  "abbr": "SM",
+  "address": "3744 Walker Avenue",
+  "cityLine": "Memphis, TN 38152-3550",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/sm.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/76",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/76/int",
+  "departments": [
+   {
+    "name": "Bioinformatics",
+    "room": "402",
+    "phone": "901-678-3132"
+   },
+   {
+    "name": "Chairman - Chemistry",
+    "room": "210",
+    "phone": "901-678-2622"
+   },
+   {
+    "name": "Chemistry",
+    "room": "317",
+    "phone": "901-678-2625"
+   },
+   {
+    "name": "Chemistry, Department of",
+    "room": "213",
+    "phone": "901-678-2621"
+   },
+   {
+    "name": "Computer Lab",
+    "room": "112",
+    "phone": null
+   },
+   {
+    "name": "Director - Graduate Studies",
+    "room": "011",
+    "phone": "901-678-2632"
+   },
+   {
+    "name": "Local Technical Supporter II",
+    "room": "204",
+    "phone": "901-678-2939"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "110",
+    "phone": null
+   },
+   {
+    "name": "Smart Lab",
+    "room": "414",
+    "phone": null
+   },
+   {
+    "name": "Storeroom, Chemistry",
+    "room": "003",
+    "phone": "901-678-2633"
+   },
+   {
+    "name": "TigerLAN Multimedia Classroom",
+    "room": "110",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Smart Classroom",
+    "room": "110",
+    "phone": null
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "102",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "102",
+    "phone": "901-678-3535"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "304",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "TigerLAN Smart Classroom - Residence Life",
+    "room": "304",
+    "phone": "901-678-3535"
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "name": "Nellie Angel Smith Hall",
+  "listName": "Smith Hall, Nellie Angel",
+  "abbr": "SH",
+  "address": "416 Patterson Street",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/sh.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/77",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/77/int",
+  "departments": [
+   {
+    "name": "Smith Hall - Front Desk",
+    "room": null,
+    "phone": "901-678-2151"
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "name": "South Hall",
+  "listName": "South Hall",
+  "abbr": "SO",
+  "address": "3825 Southern Avenue",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/so.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/78",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/78/int",
+  "departments": [
+   {
+    "name": "South Hall - Cafeteria",
+    "room": null,
+    "phone": "901-678-2222"
+   },
+   {
+    "name": "South Hall - Front Desk",
+    "room": null,
+    "phone": "901-678-2820"
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "name": "Student Recreation and Fitness Center",
+  "listName": "Student Recreation and Fitness Center",
+  "abbr": "REC",
+  "address": "624 Echles Street",
+  "cityLine": "Memphis, TN 38152-3710",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/rec.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/79",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/79/int",
+  "departments": [
+   {
+    "name": "Aquatics and Safety",
+    "room": "100I",
+    "phone": "901-678-3461"
+   },
+   {
+    "name": "Asst. Director - Campus Recreation and Intramural Services",
+    "room": "100J",
+    "phone": "901-678-3460"
+   },
+   {
+    "name": "Campus Recreation",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Campus Recreation Intramural Services (CRIS)",
+    "room": "100",
+    "phone": "901-678-2811"
+   },
+   {
+    "name": "Club Sports",
+    "room": "153E",
+    "phone": "901-678-3460"
+   },
+   {
+    "name": "Director - Campus Recreation and Intramural Services",
+    "room": "155",
+    "phone": "901-678-2811"
+   },
+   {
+    "name": "Fitness Assessment",
+    "room": "201",
+    "phone": "901-678-1383"
+   },
+   {
+    "name": "Handball / Racquetball / Tennis Court Reservations",
+    "room": "098",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Intramural / Recreation Program",
+    "room": "128",
+    "phone": "901-678-2802"
+   },
+   {
+    "name": "Intramural Office",
+    "room": "128",
+    "phone": "901-678-2812"
+   },
+   {
+    "name": "Intramural Program and Schedule Information",
+    "room": "128",
+    "phone": "901-678-2802"
+   },
+   {
+    "name": "Intramural Program and Schedule Information",
+    "room": "128",
+    "phone": "901-678-2312"
+   },
+   {
+    "name": "Massage Therapy",
+    "room": "159",
+    "phone": "901-678-3454"
+   },
+   {
+    "name": "Membership",
+    "room": "100D",
+    "phone": "901-678-3459"
+   },
+   {
+    "name": "Memphis Tiger Swim Coach",
+    "room": "100A",
+    "phone": "901-678-2809"
+   },
+   {
+    "name": "Racquetball Team Information",
+    "room": "128",
+    "phone": "901-678-3458"
+   },
+   {
+    "name": "Recreation Office",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Recreation Program Schedule",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Recreation Program, Fitness and Schedule Information",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Recreation Reservations",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Scheduling / Facilities",
+    "room": "153B",
+    "phone": "901-678-3457"
+   },
+   {
+    "name": "Scheduling Office",
+    "room": "100E",
+    "phone": "901-678-3459"
+   },
+   {
+    "name": "Security Supervisor and Equipment Technician",
+    "room": "147",
+    "phone": "901-678-3455"
+   },
+   {
+    "name": "Space Scheduling",
+    "room": "153B",
+    "phone": "901-678-3457"
+   },
+   {
+    "name": "Swim Team",
+    "room": "155",
+    "phone": "901-678-2809"
+   },
+   {
+    "name": "Swimming Pool Schedule",
+    "room": "100A",
+    "phone": "901-678-2801"
+   },
+   {
+    "name": "Tiger Swimming",
+    "room": "145",
+    "phone": "901-678-2809"
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "name": "Edward and Bernice Humphreys Theater Building",
+  "listName": "Theatre Building",
+  "abbr": "TH",
+  "address": "3745 Central Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/tc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/80",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/80/int",
+  "departments": [
+   {
+    "name": "Broadcasting - Radio Production Center",
+    "room": "G13",
+    "phone": "901-678-2560"
+   },
+   {
+    "name": "Business Office - WUMR-FM",
+    "room": "G5",
+    "phone": "901-678-2560"
+   },
+   {
+    "name": "Jazz Connection",
+    "room": "G13",
+    "phone": "877-955-JAZZ"
+   },
+   {
+    "name": "Memphis Moving Line",
+    "room": "229",
+    "phone": "901-678-3183"
+   },
+   {
+    "name": "P.O.D. Express",
+    "room": null,
+    "phone": "901-573-9003"
+   },
+   {
+    "name": "Radio Production Center (WUMR-FM)",
+    "room": "G13",
+    "phone": "901-678-2560"
+   },
+   {
+    "name": "Request Line",
+    "room": null,
+    "phone": "901-678-4867"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "101",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "103",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "107",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "109",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "113",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "115",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "201",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "207",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "209",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "215",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "237A",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Classroom",
+    "room": "G25",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Smart Lab",
+    "room": "216",
+    "phone": null
+   },
+   {
+    "name": "Theatre and Dance, Department of",
+    "room": "144",
+    "phone": "901-678-2523"
+   },
+   {
+    "name": "Ticket Office - Theatre and Dance",
+    "room": "147",
+    "phone": "901-678-2576"
+   },
+   {
+    "name": "WUMR The Jazz Lover U92 FM",
+    "room": "G13",
+    "phone": "901-678-2560"
+   },
+   {
+    "name": "WUMR Underwriting",
+    "room": "G13",
+    "phone": "901-690-5421"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "name": "Jones Hall Cafeteria",
+  "listName": "Tiger Den",
+  "abbr": "JOC",
+  "address": "3718 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-3383",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/joc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/11",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/11/int",
+  "departments": [
+   {
+    "name": "Cafeteria",
+    "room": null,
+    "phone": "901-678-2046"
+   },
+   {
+    "name": "Catering Office",
+    "room": null,
+    "phone": "901-678-2046"
+   },
+   {
+    "name": "Director - Dining Services",
+    "room": null,
+    "phone": "901-678-2112"
+   },
+   {
+    "name": "Food Hotline",
+    "room": null,
+    "phone": "901-678-2046"
+   },
+   {
+    "name": "Subway Café",
+    "room": null,
+    "phone": null
+   },
+   {
+    "name": "Tiger Dining Services",
+    "room": null,
+    "phone": "901-678-2112"
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "name": "UMRF Research Park",
+  "listName": "UMRF Research Park",
+  "abbr": null,
+  "address": "460 S. Highland St.",
+  "cityLine": "Memphis, TN 38152",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/notavail.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/235",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/235/int",
+  "departments": []
+ },
+ {
+  "id": 82,
+  "name": "University Center",
+  "listName": "University Center",
+  "abbr": "UC",
+  "address": "499 University",
+  "cityLine": "Memphis, TN 38152-3460",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/uc.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/82",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/82/int",
+  "departments": [
+   {
+    "name": "Campus Postal Station (Post Office)",
+    "room": "259",
+    "phone": "901.678.2380"
+   },
+   {
+    "name": "Chartwells",
+    "room": "110",
+    "phone": "901-678-2325"
+   },
+   {
+    "name": "Conference & Event Services",
+    "room": "255",
+    "phone": "901.678.5000"
+   },
+   {
+    "name": "Dean of Students",
+    "room": "359",
+    "phone": "901.678.2187"
+   },
+   {
+    "name": "Office of Student Accountability",
+    "room": "359",
+    "phone": "901.678.2298"
+   },
+   {
+    "name": "Relaxation Zone",
+    "room": "227",
+    "phone": "901.678.2287"
+   },
+   {
+    "name": "Service Learning and Volunteerism",
+    "room": "214",
+    "phone": "901.678.5575"
+   },
+   {
+    "name": "Student Activities Council (SAC)",
+    "room": "210",
+    "phone": "901.678.8679"
+   },
+   {
+    "name": "Student Engagement",
+    "room": "243",
+    "phone": "901.678.3945"
+   },
+   {
+    "name": "Student Government Association (SGA)",
+    "room": "223",
+    "phone": "901.678.2897"
+   },
+   {
+    "name": "Student Leadership & Involvement (SLI)",
+    "room": "211",
+    "phone": "901.678.8679"
+   },
+   {
+    "name": "Technology Hub",
+    "room": "265",
+    "phone": "901.678.8888"
+   },
+   {
+    "name": "Tiger Pantry",
+    "room": "275",
+    "phone": "901.678.2187"
+   },
+   {
+    "name": "Veterans and Military Student Support",
+    "room": "222",
+    "phone": "901.678.1425"
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "name": "Wesley Foundation (Methodist)",
+  "listName": "Wesley Foundation (Methodist)",
+  "abbr": "8",
+  "address": "3625 Midland Avenue",
+  "cityLine": "Memphis, TN 38111",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/wesley.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/93",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/93/int",
+  "departments": [
+   {
+    "name": "Wesley Foundation United Methodist Campus Ministry",
+    "room": null,
+    "phone": "901-458-5808"
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "name": "John S. Wilder Tower",
+  "listName": "Wilder Tower, John S.",
+  "abbr": "WT",
+  "address": "3675 Alumni Avenue",
+  "cityLine": "Memphis, TN 38152-0001",
+  "photo": "https://umwa.memphis.edu/campusmap/assets/images/wt.jpg",
+  "floorPlans": "https://umwa.memphis.edu/campusmap/index.php/floor_plans/index/84",
+  "sourceUrl": "https://umwa.memphis.edu/campusmap/index.php/welcome/building/84/int",
+  "departments": [
+   {
+    "name": "Academic Advisor - Athletics",
+    "room": "612",
+    "phone": "901-678-2714"
+   },
+   {
+    "name": "Academic Counseling Center",
+    "room": "212",
+    "phone": "901-678-2062"
+   },
+   {
+    "name": "Academic Fresh Start",
+    "room": "500",
+    "phone": "901-678-2393"
+   },
+   {
+    "name": "Academic Records Analysis",
+    "room": "003",
+    "phone": "901-678-3928"
+   },
+   {
+    "name": "Academic Retention and Enrichment Services (CARES), Center for",
+    "room": "500",
+    "phone": "901-678-2393"
+   },
+   {
+    "name": "Academic Student Records Analysis",
+    "room": "003",
+    "phone": "901-678-3928"
+   },
+   {
+    "name": "Administration / System Support",
+    "room": "003",
+    "phone": "901-678-2141"
+   },
+   {
+    "name": "Admissions, Office of",
+    "room": "101",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Ask TOM Answer Center",
+    "room": "Lobby",
+    "phone": null
+   },
+   {
+    "name": "Association of Students with Disabilities",
+    "room": "110",
+    "phone": null
+   },
+   {
+    "name": "Asst. Vice Provost - Graduate Studies",
+    "room": "800",
+    "phone": "901-678-4212"
+   },
+   {
+    "name": "Athletic Academic Services (CAAS), Center for",
+    "room": "600",
+    "phone": null
+   },
+   {
+    "name": "Athletics Computer Lab",
+    "room": "600",
+    "phone": "901-678-3986"
+   },
+   {
+    "name": "Athletics Computer Lab",
+    "room": "600",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Athletics Computer Lab",
+    "room": "700",
+    "phone": "901-678-8888"
+   },
+   {
+    "name": "Athletics Computer Lab",
+    "room": "700",
+    "phone": "901-678-3986"
+   },
+   {
+    "name": "Campus Card Office (ID Cards)",
+    "room": "115",
+    "phone": "901-678-2712"
+   },
+   {
+    "name": "Career Services",
+    "room": "400",
+    "phone": "901-678-2239"
+   },
+   {
+    "name": "CARES Dept Computer Lab",
+    "room": "500",
+    "phone": null
+   },
+   {
+    "name": "Cashier's Office",
+    "room": "115",
+    "phone": "901-678-5579"
+   },
+   {
+    "name": "Class Scheduling",
+    "room": "003",
+    "phone": "901-678-3931"
+   },
+   {
+    "name": "Classroom Scheduling",
+    "room": "003",
+    "phone": "901-678-5520"
+   },
+   {
+    "name": "Counseling Center",
+    "room": "211",
+    "phone": "901-678-2068"
+   },
+   {
+    "name": "Counseling Services",
+    "room": "211",
+    "phone": "901-678-2068"
+   },
+   {
+    "name": "Counseling, Tutoring and Testing",
+    "room": "206",
+    "phone": "901-678-2067"
+   },
+   {
+    "name": "Director - Career Services",
+    "room": "400",
+    "phone": "901-678-2239"
+   },
+   {
+    "name": "Director - Counseling, Tutoring and Testing",
+    "room": "206",
+    "phone": "901-678-2067"
+   },
+   {
+    "name": "Director - Disability Resources Services",
+    "room": "110",
+    "phone": "901-678-2880"
+   },
+   {
+    "name": "Disability Resources Services",
+    "room": "110",
+    "phone": "901-678-2880"
+   },
+   {
+    "name": "Employment - Student",
+    "room": "103",
+    "phone": "901-678-3708"
+   },
+   {
+    "name": "Employment - Student",
+    "room": "103",
+    "phone": "901-678-3680"
+   },
+   {
+    "name": "Enrollment Certification",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Enrollment Services",
+    "room": "106",
+    "phone": "901-678-5218"
+   },
+   {
+    "name": "Enrollment Verification",
+    "room": "003",
+    "phone": "901-678-2676"
+   },
+   {
+    "name": "Freshman Admissions",
+    "room": "201",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Freshman Orientation Program",
+    "room": "101",
+    "phone": "901-678-5513"
+   },
+   {
+    "name": "General Information - Registrar",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Graduate Admissions - Enrollment Services",
+    "room": "101",
+    "phone": "901-678-2911"
+   },
+   {
+    "name": "Graduate School",
+    "room": "800",
+    "phone": "901-678-4212"
+   },
+   {
+    "name": "Graduate Student Association",
+    "room": "800",
+    "phone": "901-678-4081"
+   },
+   {
+    "name": "High School Curricular Deficiencies",
+    "room": "500",
+    "phone": "901-678-2393"
+   },
+   {
+    "name": "ID (Staff) Office",
+    "room": "115",
+    "phone": "901-678-2712"
+   },
+   {
+    "name": "International Admissions - Graduate",
+    "room": "101",
+    "phone": "901-678-2911"
+   },
+   {
+    "name": "International Admissions - Undergraduate",
+    "room": "201",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Loans and Grants",
+    "room": "103",
+    "phone": "901-678-4825"
+   },
+   {
+    "name": "New Student Orientation",
+    "room": "101",
+    "phone": "901-678-5513"
+   },
+   {
+    "name": "Orientation Services",
+    "room": "101",
+    "phone": "901-678-5513"
+   },
+   {
+    "name": "Part-Time Placement - Off-Campus",
+    "room": "400",
+    "phone": "901-678-2239"
+   },
+   {
+    "name": "Readmissions - Graduate",
+    "room": "101",
+    "phone": "901-678-2911"
+   },
+   {
+    "name": "Readmissions - Undergraduate",
+    "room": "201",
+    "phone": "901-678-5775"
+   },
+   {
+    "name": "Recruiting and Special Events - Student Relations",
+    "room": "101",
+    "phone": "901-678-2169"
+   },
+   {
+    "name": "Recruitment and Orientation Services, Office of",
+    "room": "101",
+    "phone": "901-678-2169"
+   },
+   {
+    "name": "Recruitment and Orientation Services, Office of",
+    "room": "101",
+    "phone": "800-669-2678"
+   },
+   {
+    "name": "Registrar Dept Computer Lab",
+    "room": "001",
+    "phone": null
+   },
+   {
+    "name": "Registrar's Helpline",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Registrar, Office of the",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Registration Services",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Residency Classification - Graduate",
+    "room": "101",
+    "phone": "901-678-2911"
+   },
+   {
+    "name": "Residency Classification - Undergraduate",
+    "room": "201",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Scholarships - Financial Aid",
+    "room": "201",
+    "phone": "901-678-3213"
+   },
+   {
+    "name": "Student Accounts",
+    "room": "115",
+    "phone": "901-678-5579"
+   },
+   {
+    "name": "Student Aid Office",
+    "room": "103",
+    "phone": "901-678-4825"
+   },
+   {
+    "name": "Student Aid Office",
+    "room": "103",
+    "phone": "901-678-2303"
+   },
+   {
+    "name": "Student and Faculty Services",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Student Employment Office",
+    "room": "103",
+    "phone": "901-678-4825"
+   },
+   {
+    "name": "Student Financial Aid, Office of",
+    "room": "103",
+    "phone": "901-678-4825"
+   },
+   {
+    "name": "Student Self Service",
+    "room": "003",
+    "phone": "901-678-2810"
+   },
+   {
+    "name": "Student Traffic Court",
+    "room": "900",
+    "phone": "901-678-2093"
+   },
+   {
+    "name": "Traffic Appeals - Students",
+    "room": "900",
+    "phone": "901-678-2053"
+   },
+   {
+    "name": "Transcripts",
+    "room": "003",
+    "phone": "901-678-3927"
+   },
+   {
+    "name": "Transfer Students",
+    "room": "201",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Transitional Academic Studies",
+    "room": "212",
+    "phone": "901-678-2028"
+   },
+   {
+    "name": "Undergraduate Academic Services",
+    "room": "200",
+    "phone": "901-678-2783"
+   },
+   {
+    "name": "Undergraduate Admissions - Enrollment Services",
+    "room": "101",
+    "phone": "901-678-2111"
+   },
+   {
+    "name": "Undergraduate Admissions - Enrollment Services",
+    "room": "101",
+    "phone": "800-669-2678"
+   },
+   {
+    "name": "University & Student Business Services",
+    "room": "115",
+    "phone": "901-678-2712"
+   },
+   {
+    "name": "Veterans Educational Benefits and Certification",
+    "room": "003",
+    "phone": "901-678-2996"
+   },
+   {
+    "name": "Vice Provost - Enrollment Services",
+    "room": "106",
+    "phone": "901-678-5218"
+   },
+   {
+    "name": "Web Payment System",
+    "room": null,
+    "phone": "901-678-2712"
+   },
+   {
+    "name": "Withdrawal Information",
+    "room": "003",
+    "phone": "901-678-2810"
+   }
+  ]
+ }
+]

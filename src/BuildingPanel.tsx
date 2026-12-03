@@ -1,0 +1,92 @@
+import { useMemo, useState } from 'react'
+import { KIND_LABELS } from './campus'
+import type { BuildingProps } from './types'
+import { useUofMBuilding } from './useUofMBuildings'
+
+export const kindLabel = (b: BuildingProps) =>
+  b.kind ? KIND_LABELS[b.kind] ?? b.kind : b.uofmId ? 'University building' : 'Building'
+
+type Props = { building: BuildingProps; initialFilter?: string; onClose: () => void }
+
+export default function BuildingPanel({ building, initialFilter = '', onClose }: Props) {
+  const details = useUofMBuilding(building.uofmId)
+  const [filter, setFilter] = useState(initialFilter)
+  const [photoOk, setPhotoOk] = useState(true)
+
+  const departments = useMemo(() => {
+    const list = details?.departments ?? []
+    const q = filter.trim().toLowerCase()
+    return q ? list.filter((d) => `${d.name} ${d.room ?? ''}`.toLowerCase().includes(q)) : list
+  }, [details, filter])
+
+  const photo = details?.photo ?? building.photo
+  const address = details?.address ?? building.address
+
+  return (
+    <aside className="panel" aria-label={`${building.name} details`}>
+      <button className="close" onClick={onClose} aria-label="Close">×</button>
+
+      {photo && photoOk && (
+        <figure className="photo">
+          <img src={photo} alt={building.name ?? ''} onError={() => setPhotoOk(false)} />
+          <figcaption>Photo: University of Memphis</figcaption>
+        </figure>
+      )}
+
+      <h2>
+        {details?.name ?? building.name}
+        {(details?.abbr ?? building.abbr) && <span className="abbr">{details?.abbr ?? building.abbr}</span>}
+      </h2>
+      <p className="muted">{kindLabel(building)}</p>
+      {building.featureId == null && building.uofmId != null && (
+        <p className="notice">This building isn’t drawn on the map yet.</p>
+      )}
+
+      <dl>
+        {address && (<><dt>Address</dt><dd>{address}{details?.cityLine ? `, ${details.cityLine}` : ', Memphis, TN 38152'}</dd></>)}
+        {building.levels && (<><dt>Floors</dt><dd>{building.levels}</dd></>)}
+      </dl>
+
+      <div className="actions">
+        <button disabled>Directions</button>
+        <button disabled>Street view</button>
+        <button disabled>Nearby parking</button>
+        {details?.floorPlans && <a className="chip" href={details.floorPlans} target="_blank" rel="noreferrer">Floor plans ↗</a>}
+      </div>
+
+      {details && details.departments.length > 0 && (
+        <section>
+          <h3>Departments & offices <span className="muted">({details.departments.length})</span></h3>
+          {(details.departments.length > 6 || filter) && (
+            <input
+              className="filter"
+              placeholder="Filter departments or rooms…"
+              value={filter}
+              onChange={(e) => setFilter(e.target.value)}
+            />
+          )}
+          <ul className="depts">
+            {departments.map((d) => (
+              <li key={`${d.name}-${d.room}`}>
+                <span className="dept-name">{d.name}</span>
+                <span className="dept-meta">
+                  {d.room && <span>Room {d.room}</span>}
+                  {d.phone && <a href={`tel:${d.phone}`}>{d.phone}</a>}
+                </span>
+              </li>
+            ))}
+            {departments.length === 0 && <li className="muted">No matches</li>}
+          </ul>
+        </section>
+      )}
+
+      {details ? (
+        <p className="muted small">
+          Source: <a href={details.sourceUrl} target="_blank" rel="noreferrer">UofM Campus Map</a>
+        </p>
+      ) : building.uofmId == null ? (
+        <p className="muted small">No official UofM details for this building.</p>
+      ) : null}
+    </aside>
+  )
+}
