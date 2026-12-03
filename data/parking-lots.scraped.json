@@ -1,0 +1,730 @@
+{
+ "scrapedAt": "2026-12-03",
+ "source": "https://www.memphis.edu/parking/permit/",
+ "eveningGeneral": [
+  "10",
+  "19",
+  "31",
+  "43",
+  "52",
+  "53",
+  "45"
+ ],
+ "lots": [
+  {
+   "id": "2",
+   "name": "Zach Curlin Visitor Lot 2",
+   "permits": [
+    "visitor"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "visitor": 18,
+    "accessible": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/visitor.php#2",
+   "shortName": "Zach Curlin Visitor Lot 2"
+  },
+  {
+   "id": "3",
+   "name": "Zach Curlin Garage Lot 03",
+   "permits": [
+    "priority",
+    "visitor"
+   ],
+   "gated": true,
+   "garage": true,
+   "spaces": {
+    "parking": 894,
+    "accessible": 38
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#3",
+   "shortName": "Zach Curlin Garage Lot 03"
+  },
+  {
+   "id": "5",
+   "name": "Zach Curlin South Lot 5",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 145
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#5",
+   "shortName": "Zach Curlin South Lot 5"
+  },
+  {
+   "id": "6",
+   "name": "Campus School Lot 6",
+   "permits": [
+    "priority",
+    "visitor"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "priority": 20,
+    "visitor": 6,
+    "accessible": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#6",
+   "shortName": "Campus School Lot 6"
+  },
+  {
+   "id": "7",
+   "name": "Priority Gated Access Lot 7",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 49,
+    "accessible": 2,
+    "loading": 4
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#7",
+   "shortName": "Lot 7"
+  },
+  {
+   "id": "8",
+   "name": "Resident Gated Access Lot 8",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 110
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#8",
+   "shortName": "Lot 8"
+  },
+  {
+   "id": "9",
+   "name": "Priority Gated Access Lot 9",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "accessible": 11,
+    "loading": 4
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#9",
+   "shortName": "Lot 9"
+  },
+  {
+   "id": "10",
+   "name": "Crews Lot 10",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 27,
+    "accessible": 3,
+    "visitor": 3
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#10",
+   "eveningGeneral": true,
+   "shortName": "Crews Lot 10"
+  },
+  {
+   "id": "11",
+   "name": "AOB Lot 11",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 188,
+    "accessible": 5
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#11",
+   "shortName": "AOB Lot 11"
+  },
+  {
+   "id": "12",
+   "name": "Normal Street Lot 12",
+   "permits": [
+    "general",
+    "visitor"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 4,
+    "reserved": 1,
+    "visitor": 5,
+    "accessible": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#12",
+   "shortName": "Normal Street Lot 12"
+  },
+  {
+   "id": "13",
+   "name": "Alumni Center Lot 13",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 164,
+    "visitor": 4,
+    "accessible": 5,
+    "reserved": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#13",
+   "shortName": "Alumni Center Lot 13"
+  },
+  {
+   "id": "14",
+   "name": "Goodman Street Lot 14",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 28,
+    "accessible": 3,
+    "loading": 3
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#14",
+   "shortName": "Goodman Street Lot 14"
+  },
+  {
+   "id": "15",
+   "name": "South Lot 15",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 829
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#15",
+   "shortName": "South Lot 15"
+  },
+  {
+   "id": "16",
+   "name": "Priority Permit Access Lot 16",
+   "permits": [
+    "priority"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "priority": 40
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#16",
+   "shortName": "Lot 16"
+  },
+  {
+   "id": "17",
+   "name": "Priority Gated Access Lot 17",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 92
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#17",
+   "shortName": "Lot 17"
+  },
+  {
+   "id": "18",
+   "name": "South Garage Lot 18",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": true,
+   "spaces": {
+    "general": 1110,
+    "accessible": 22
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#18",
+   "shortName": "South Garage Lot 18"
+  },
+  {
+   "id": "19",
+   "name": "Patterson Lot 19",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 179,
+    "reserved": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#19",
+   "eveningGeneral": true,
+   "shortName": "Patterson Lot 19"
+  },
+  {
+   "id": "20",
+   "name": "South Lot 20",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 675,
+    "accessible": 10
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#20",
+   "shortName": "South Lot 20"
+  },
+  {
+   "id": "21",
+   "name": "Resident Gated Access Lot 21",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 58,
+    "accessible": 15,
+    "loading": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#21",
+   "shortName": "Lot 21"
+  },
+  {
+   "id": "22",
+   "name": "Resident Un-gated Access Lot 22",
+   "permits": [
+    "resident"
+   ],
+   "gated": false,
+   "garage": false,
+   "spaces": {
+    "resident": 21,
+    "loading": 2,
+    "accessible": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#22",
+   "shortName": "Lot 22"
+  },
+  {
+   "id": "24",
+   "name": "Resident Un-gated Access Lot 24",
+   "permits": [
+    "resident"
+   ],
+   "gated": false,
+   "garage": false,
+   "spaces": {
+    "resident": 26,
+    "loading": 2,
+    "accessible": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#24",
+   "shortName": "Lot 24"
+  },
+  {
+   "id": "28",
+   "name": "Resident Un-gated Access Lot 28",
+   "permits": [
+    "resident"
+   ],
+   "gated": false,
+   "garage": false,
+   "spaces": {
+    "resident": 9,
+    "reserved": 9,
+    "loading": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#28",
+   "shortName": "Lot 28"
+  },
+  {
+   "id": "29",
+   "name": "Resident Gated Access Lot 29",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 147
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#29",
+   "shortName": "Lot 29"
+  },
+  {
+   "id": "30",
+   "name": "Resident Gated Access Lot 30",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 46,
+    "accessible": 5,
+    "loading": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#30",
+   "shortName": "Lot 30"
+  },
+  {
+   "id": "31",
+   "name": "Honors Lot 31",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 52,
+    "reserved": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#31",
+   "eveningGeneral": true,
+   "shortName": "Honors Lot 31"
+  },
+  {
+   "id": "34/37",
+   "name": "Resident Gated Access Lot 34/37",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 267,
+    "accessible": 9,
+    "loading": 4
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#34/37",
+   "shortName": "Lot 34/37"
+  },
+  {
+   "id": "35",
+   "name": "Resident Gated Access Lot 35",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 200
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#35",
+   "shortName": "Lot 35"
+  },
+  {
+   "id": "38",
+   "name": "Info Center Lot 38",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 32,
+    "visitor": 4,
+    "accessible": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#38",
+   "shortName": "Info Center Lot 38"
+  },
+  {
+   "id": "39",
+   "name": "Fogelman Drive Lot 39",
+   "permits": [
+    "visitor"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "accessible": 21,
+    "visitor": 3
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/visitor.php#39",
+   "shortName": "Fogelman Drive Lot 39"
+  },
+  {
+   "id": "40",
+   "name": "Innovation Garage Lot 40 (Fogelman Drive)",
+   "permits": [
+    "priority",
+    "visitor"
+   ],
+   "gated": true,
+   "garage": true,
+   "spaces": {
+    "priority": 838,
+    "accessible": 12
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#40",
+   "shortName": "Innovation Garage Lot 40 (Fogelman Drive)"
+  },
+  {
+   "id": "43",
+   "name": "Music Lot 43",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 24,
+    "accessible": 5,
+    "loading": 3,
+    "reserved": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#43",
+   "eveningGeneral": true,
+   "shortName": "Music Lot 43"
+  },
+  {
+   "id": "44",
+   "name": "Central Lot 44",
+   "permits": [
+    "general",
+    "visitor"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 961,
+    "visitor": 10,
+    "accessible": 31
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#44",
+   "shortName": "Central Lot 44"
+  },
+  {
+   "id": "45",
+   "name": "Engineering Lot 45",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 240,
+    "accessible": 5,
+    "reserved": 1,
+    "loading": 10
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#45",
+   "eveningGeneral": true,
+   "shortName": "Engineering Lot 45"
+  },
+  {
+   "id": "46",
+   "name": "Conlee Lot 46",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 728,
+    "parking": 4
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#46",
+   "shortName": "Conlee Lot 46"
+  },
+  {
+   "id": "48",
+   "name": "Resident Gate Access Lot 48",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 305,
+    "accessible": 15,
+    "loading": 8
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#48",
+   "shortName": "Lot 48"
+  },
+  {
+   "id": "50",
+   "name": "Zach Curlin North Lot 50",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 113
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#50",
+   "shortName": "Zach Curlin North Lot 50"
+  },
+  {
+   "id": "51",
+   "name": "Zach Curlin Center Lot 51",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 70
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#51",
+   "shortName": "Zach Curlin Center Lot 51"
+  },
+  {
+   "id": "52",
+   "name": "Desoto Lot 52",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 44,
+    "accessible": 10,
+    "loading": 3,
+    "reserved": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#52",
+   "eveningGeneral": true,
+   "shortName": "Desoto Lot 52"
+  },
+  {
+   "id": "53",
+   "name": "Statesman Lot 53",
+   "permits": [
+    "priority"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "priority": 189,
+    "accessible": 3
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/priority.php#53",
+   "eveningGeneral": true,
+   "shortName": "Statesman Lot 53"
+  },
+  {
+   "id": "54",
+   "name": "3918 Central Lot 54",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 19,
+    "accessible": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#54",
+   "shortName": "3918 Central Lot 54"
+  },
+  {
+   "id": "56",
+   "name": "Lipman School Lot 56",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 40,
+    "accessible": 1
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#56",
+   "shortName": "Lipman School Lot 56"
+  },
+  {
+   "id": "57",
+   "name": "Earthquake Center Lot 57",
+   "permits": [
+    "general"
+   ],
+   "gated": null,
+   "garage": false,
+   "spaces": {
+    "general": 29,
+    "accessible": 2,
+    "loading": 2
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/general.php#57",
+   "shortName": "Earthquake Center Lot 57"
+  },
+  {
+   "id": "68",
+   "name": "Resident Gate Access Lot 68",
+   "permits": [
+    "resident"
+   ],
+   "gated": true,
+   "garage": false,
+   "spaces": {
+    "resident": 230,
+    "accessible": 6
+   },
+   "notes": [],
+   "source": "https://www.memphis.edu/parking/permit/resident.php#68",
+   "shortName": "Lot 68"
+  }
+ ]
+}

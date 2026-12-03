@@ -1,0 +1,213 @@
+{
+  "_comment": "Hand-placed lot locations (UofM does not publish them). Edit lng/lat to correct a lot; in dev, Alt+click the map to log coordinates. confidence: confirmed | likely | approximate.",
+  "lots": {
+    "2": {
+      "lngLat": [
+        -89.934378,
+        35.117638
+      ],
+      "confidence": "likely",
+      "why": "Visitor parking icon east of Zach Curlin Garage"
+    },
+    "3": {
+      "lngLat": [
+        -89.935466,
+        35.117785
+      ],
+      "confidence": "confirmed",
+      "why": "Zach Curlin Garage (PG2) on the official map"
+    },
+    "5": {
+      "lngLat": [
+        -89.933439,
+        35.117613
+      ],
+      "confidence": "likely",
+      "why": "General lot east of Zach Curlin St (south)"
+    },
+    "6": {
+      "lngLat": [
+        -89.934136,
+        35.117059
+      ],
+      "confidence": "likely",
+      "why": "Priority lot beside Campus School"
+    },
+    "10": {
+      "lngLat": [
+        -89.941666,
+        35.116963
+      ],
+      "confidence": "likely",
+      "why": "Priority lot beside the Crews Center"
+    },
+    "11": {
+      "lngLat": [
+        -89.933626,
+        35.114215
+      ],
+      "confidence": "likely",
+      "why": "General lot east of the Athletic Office Building"
+    },
+    "13": {
+      "lngLat": [
+        -89.934373,
+        35.113715
+      ],
+      "confidence": "likely",
+      "why": "General lot beside the Alumni Center"
+    },
+    "14": {
+      "lngLat": [
+        -89.934579,
+        35.114801
+      ],
+      "confidence": "likely",
+      "why": "General lot on Goodman St"
+    },
+    "15": {
+      "lngLat": [
+        -89.938934,
+        35.114137
+      ],
+      "confidence": "approximate",
+      "why": "Large general lot south of the railroad (west)"
+    },
+    "18": {
+      "lngLat": [
+        -89.938852,
+        35.115593
+      ],
+      "confidence": "confirmed",
+      "why": "Southern Avenue garage (PG3) on the official map"
+    },
+    "19": {
+      "lngLat": [
+        -89.941409,
+        35.118307
+      ],
+      "confidence": "approximate",
+      "why": "Priority lot west of Patterson St"
+    },
+    "20": {
+      "lngLat": [
+        -89.936181,
+        35.115254
+      ],
+      "confidence": "approximate",
+      "why": "Large general lot south of the railroad (east)"
+    },
+    "22": {
+      "lngLat": [
+        -89.939237,
+        35.119547
+      ],
+      "confidence": "likely",
+      "why": "Resident parking along State Street"
+    },
+    "24": {
+      "lngLat": [
+        -89.939893,
+        35.119715
+      ],
+      "confidence": "likely",
+      "why": "Resident parking on Desoto Ave (west)"
+    },
+    "28": {
+      "lngLat": [
+        -89.94,
+        35.120637
+      ],
+      "confidence": "likely",
+      "why": "Resident parking on Veterans Ave"
+    },
+    "31": {
+      "lngLat": [
+        -89.941104,
+        35.119488
+      ],
+      "confidence": "likely",
+      "why": "Priority lot beside Honors Hall"
+    },
+    "39": {
+      "lngLat": [
+        -89.938573,
+        35.122101
+      ],
+      "confidence": "approximate",
+      "why": "Accessible + visitor spaces near Fogelman Drive"
+    },
+    "40": {
+      "lngLat": [
+        -89.938326,
+        35.121782
+      ],
+      "confidence": "likely",
+      "why": "Priority + visitor garage (PG1) on Innovation Drive"
+    },
+    "43": {
+      "lngLat": [
+        -89.936858,
+        35.122132
+      ],
+      "confidence": "approximate",
+      "why": "Between Theatre and Music buildings"
+    },
+    "44": {
+      "lngLat": [
+        -89.936443,
+        35.123742
+      ],
+      "confidence": "likely",
+      "why": "Large general lot north of Central Ave with visitor + accessible spaces"
+    },
+    "45": {
+      "lngLat": [
+        -89.934541,
+        35.121856
+      ],
+      "confidence": "likely",
+      "why": "Priority lot beside the Engineering buildings"
+    },
+    "50": {
+      "lngLat": [
+        -89.933396,
+        35.1208
+      ],
+      "confidence": "likely",
+      "why": "General lot east of Zach Curlin St (north)"
+    },
+    "51": {
+      "lngLat": [
+        -89.933417,
+        35.119806
+      ],
+      "confidence": "likely",
+      "why": "General lot east of Zach Curlin St (centre)"
+    },
+    "52": {
+      "lngLat": [
+        -89.93652,
+        35.120146
+      ],
+      "confidence": "approximate",
+      "why": "Near Hudson Health Center on Desoto"
+    },
+    "56": {
+      "lngLat": [
+        -89.936043,
+        35.124596
+      ],
+      "confidence": "approximate",
+      "why": "Near the Lipman Early Childhood School (ELC)"
+    },
+    "57": {
+      "lngLat": [
+        -89.932962,
+        35.123252
+      ],
+      "confidence": "likely",
+      "why": "Beside the Earthquake Center (EQ)"
+    }
+  }
+}

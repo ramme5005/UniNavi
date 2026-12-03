@@ -34,10 +34,14 @@ Portfolio project · solo developer · web + mobile · no login · React.
 - [ ] "My location" blue dot
 
 ## Phase 2 — Parking (your priority feature)
-- [ ] Parking lots and garages as colored polygons by permit type (Commuter, Resident, Faculty/Staff, Visitor/Pay)
-- [ ] "Which lots can I use?" — pick your permit type, other lots fade out
-- [ ] Lot details: permit types, hours enforced, visitor rates, EV charging, accessible spaces
-- [ ] "Park near my building" — choose a building, get the nearest valid lot plus walking time
+- [x] 43 lots scraped from UofM Parking & Transportation (permit types, spaces, gated, evening access, visitor rates)
+- [x] Lots as numbered dots coloured by permit type (General / Priority / Resident / Visitor)
+- [x] "My permit" picker (remembered in the browser) — other lots fade out; "After 4:30 pm" and "Accessible" filters
+- [x] Lot details panel with a "you can / can't park here" verdict
+- [x] "Parking nearby" in each building panel: 3 closest valid lots + walking time
+- [ ] Place the 17 lots without a location (resident halls, unnamed priority lots, Conlee, Statesman, Info Center…) in `data/parking-locations.json` — Alt+click the map in dev to get coordinates
+- [ ] Verify "likely"/"approximate" lot positions on campus
+- [ ] Draw lot outlines (polygons) instead of dots
 - [ ] Game-day / event closure notices (editable JSON file)
 
 ## Phase 3 — Navigation tracker

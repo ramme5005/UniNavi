@@ -12,7 +12,9 @@
     "fetch:buildings": "node scripts/fetch-buildings.mjs",
     "scrape:uofm": "node scripts/scrape-uofm.mjs",
     "match": "node scripts/match-buildings.mjs",
-    "data": "npm run fetch:buildings && npm run scrape:uofm && npm run match"
+    "data": "npm run fetch:buildings && npm run scrape:uofm && npm run match && npm run scrape:parking && npm run build:parking",
+    "scrape:parking": "node scripts/scrape-parking.mjs",
+    "build:parking": "node scripts/build-parking.mjs"
   },
   "dependencies": {
     "maplibre-gl": "^6.20.0",
@@ -20,6 +22,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@types/geojson": "^7946.0.16",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.1",

@@ -1,14 +1,23 @@
 import { useMemo, useState } from 'react'
 import { KIND_LABELS } from './campus'
 import type { BuildingProps } from './types'
+import { PERMITS, walkMinutes, type Lot, type PermitFilter } from './parking'
 import { useUofMBuilding } from './useUofMBuildings'
 
 export const kindLabel = (b: BuildingProps) =>
   b.kind ? KIND_LABELS[b.kind] ?? b.kind : b.uofmId ? 'University building' : 'Building'
 
-type Props = { building: BuildingProps; initialFilter?: string; onClose: () => void }
+type Props = {
+  building: BuildingProps
+  initialFilter?: string
+  onClose: () => void
+  /** closest lots the viewer's permit allows (null while loading / no location) */
+  nearby: { lot: Lot; m: number }[] | null
+  permit: PermitFilter
+  onPickLot: (lot: Lot) => void
+}
 
-export default function BuildingPanel({ building, initialFilter = '', onClose }: Props) {
+export default function BuildingPanel({ building, initialFilter = '', onClose, nearby, permit, onPickLot }: Props) {
   const details = useUofMBuilding(building.uofmId)
   const [filter, setFilter] = useState(initialFilter)
   const [photoOk, setPhotoOk] = useState(true)
@@ -50,9 +59,33 @@ export default function BuildingPanel({ building, initialFilter = '', onClose }:
       <div className="actions">
         <button disabled>Directions</button>
         <button disabled>Street view</button>
-        <button disabled>Nearby parking</button>
         {details?.floorPlans && <a className="chip" href={details.floorPlans} target="_blank" rel="noreferrer">Floor plans ↗</a>}
       </div>
+
+      {nearby && nearby.length > 0 && (
+        <section>
+          <h3>
+            Parking nearby{' '}
+            <span className="muted">
+              {permit === 'all' ? '(any permit)' : `(${permit === 'visitor' ? 'visitor' : PERMITS[permit].label + ' permit'})`}
+            </span>
+          </h3>
+          <ul className="nearby">
+            {nearby.map(({ lot, m }) => (
+              <li key={lot.id}>
+                <button onClick={() => onPickLot(lot)}>
+                  <span className="lot-num small" style={{ background: PERMITS[lot.primary].color }}>{lot.id}</span>
+                  <span className="nearby-text">
+                    <strong>{lot.name}</strong>
+                    <small>{PERMITS[lot.primary].label}{lot.garage ? ' garage' : ' lot'}{lot.confidence === 'approximate' ? ' · approx. location' : ''}</small>
+                  </span>
+                  <span className="walk">🚶 {walkMinutes(m)} min</span>
+                </button>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {details && details.departments.length > 0 && (
         <section>
@@ -66,8 +99,9 @@ export default function BuildingPanel({ building, initialFilter = '', onClose }:
             />
           )}
           <ul className="depts">
-            {departments.map((d) => (
-              <li key={`${d.name}-${d.room}`}>
+            {departments.map((d, i) => (
+              // the UofM data has some exact duplicates (same name + room), so include the index
+              <li key={`${d.name}-${d.room}-${i}`}>
                 <span className="dept-name">{d.name}</span>
                 <span className="dept-meta">
                   {d.room && <span>Room {d.room}</span>}

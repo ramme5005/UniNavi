@@ -14,6 +14,8 @@ export type BuildingProps = {
   departmentCount?: number
   // MapLibre feature id; missing when the building has no shape on the map yet
   featureId?: number
+  /** a point on/in the building, used for "nearby parking" */
+  center?: [number, number]
 }
 
 // Full record scraped from the UofM campus map (public/data/uofm-buildings.json)

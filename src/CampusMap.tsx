@@ -13,7 +13,12 @@ type Props = {
   selectedFeatureId: number | null
   /** move the camera here whenever `key` changes */
   flyTo: FlyTarget | null
+  /** called once the base layers exist, so other layers (parking) can attach */
+  onMapReady?: (map: maplibregl.Map) => void
 }
+
+/** Layers drawn above buildings that handle their own clicks (e.g. parking markers). */
+export const CLICK_LAYERS_ABOVE: string[] = []
 
 // MapLibre's worker is served from /public (see scripts/copy-maplibre-worker.mjs)
 maplibregl.setWorkerUrl('/maplibre-gl-worker.mjs')
@@ -22,13 +27,13 @@ const SOURCE = 'campus-buildings'
 const NAMED_LAYER = 'buildings-named-fill'
 const isOn = (state: string): maplibregl.ExpressionSpecification => ['boolean', ['feature-state', state], false]
 
-export default function CampusMap({ onHover, onSelect, selectedFeatureId, flyTo }: Props) {
+export default function CampusMap({ onHover, onSelect, selectedFeatureId, flyTo, onMapReady }: Props) {
   const container = useRef<HTMLDivElement>(null)
   const mapRef = useRef<maplibregl.Map | null>(null)
   const ready = useRef(false) // true once our building layers exist
   // keep latest callbacks without re-creating the map
-  const cb = useRef({ onHover, onSelect })
-  cb.current = { onHover, onSelect }
+  const cb = useRef({ onHover, onSelect, onMapReady })
+  cb.current = { onHover, onSelect, onMapReady }
   const selectedRef = useRef<number | null>(null)
 
   const applySelected = (id: number | null) => {
@@ -115,11 +120,13 @@ export default function CampusMap({ onHover, onSelect, selectedFeatureId, flyTo 
       })
       ready.current = true
       applySelected(pendingSelected.current)
+      cb.current.onMapReady?.(map)
     })
 
-    const props = (f: MapGeoJSONFeature): BuildingProps => ({
+    const props = (f: MapGeoJSONFeature, at?: maplibregl.LngLat): BuildingProps => ({
       ...(f.properties as unknown as BuildingProps),
       featureId: typeof f.id === 'number' ? f.id : undefined,
+      center: at ? [at.lng, at.lat] : undefined,
     })
 
     // Desktop: hover card follows the pointer
@@ -138,8 +145,15 @@ export default function CampusMap({ onHover, onSelect, selectedFeatureId, flyTo 
 
     // Click / tap: open the details panel (works on phones, which have no hover)
     map.on('click', (e) => {
+      // Dev helper for placing parking lots: Alt+click logs the coordinates
+      if (import.meta.env.DEV && e.originalEvent.altKey) {
+        console.log(`lngLat: [${e.lngLat.lng.toFixed(6)}, ${e.lngLat.lat.toFixed(6)}]`)
+        return
+      }
+      const above = CLICK_LAYERS_ABOVE.filter((id) => map.getLayer(id))
+      if (above.length && map.queryRenderedFeatures(e.point, { layers: above }).length) return
       const f = map.queryRenderedFeatures(e.point, { layers: [NAMED_LAYER] })[0]
-      cb.current.onSelect(f ? props(f) : null)
+      cb.current.onSelect(f ? props(f, e.lngLat) : null)
     })
 
     return () => {
