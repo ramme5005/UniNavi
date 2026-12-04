@@ -93,7 +93,9 @@ npm run data         # re-fetch/scrape all data (slow, polite delays)
   abbreviations, departments, room codes, typo-tolerant); parking (43 lots, permit filter, evening and
   accessible filters, nearby parking); walking directions with turn-by-turn, re-routing, avoid-stairs and
   preview walk; modern redesign (navy header, category tiles, bottom tabs, bottom sheet on phones);
-  3D map with category colour-coding; login/sign-up/password reset; saved places and recents; deployed on Vercel.
+  3D map with category colour-coding; login/sign-up/password reset; saved places and recents.
+- **In progress:** Vercel deployment (project `uninavi`, team GuessMe) — needs the Vercel GitHub app
+  installed on the `ramme5005` GitHub account so Vercel can build from `main`.
 - **Next:** link the remaining 20 UofM buildings; place 17 parking lots without locations; street view
   (Mapillary); PWA/offline; shareable links; building hours; code-split the large JS bundle.
 
