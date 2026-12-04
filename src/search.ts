@@ -15,6 +15,7 @@ export type IndexEntry = {
   osmId: string | null
   center: [number, number] | null
   departments: [name: string, room: string | null][]
+  cats: string[]
 }
 
 export type SearchResult = {

@@ -57,6 +57,27 @@ for (const f of osm.features) {
 pairs.sort((a, b) => b[0] - a[0])
 for (const [, osmId, id] of pairs) take(osmId, id, 'name')
 
+// Categories for the Explore filters, from the campus map's Dining/Housing pages + simple name rules
+const special = JSON.parse(await readFile('data/uofm-special.json', 'utf8').catch(() => '{"dining":[],"housing":[]}'))
+const NOT_DINING = new Set([107, 12]) // Residence Life & Dining *office*; Campus School's cafeteria is for its pupils
+const NOT_HOUSING = new Set([37]) // Fogelman Executive Conference Center
+function categories(b) {
+  const depts = b.departments.map((d) => d.name).join(' | ')
+  const cats = []
+  if (/library/i.test(b.name)) cats.push('library')
+  if (!NOT_DINING.has(b.id) && (
+    special.dining.includes(b.id) ||
+    /\b(caf[eé]|cafeteria|bistro|bagels|subway|starbucks|chick-fil-a|food court|dining hall)\b/i.test(depts.replace(/Director[^|]*|[^|]*Office[^|]*|[^|]*Catering[^|]*/gi, ''))
+  )) cats.push('dining')
+  if (
+    (special.housing.includes(b.id) && !NOT_HOUSING.has(b.id)) ||
+    /residence|housing|centennial place|carpenter/i.test(b.name) ||
+    /front desk/i.test(depts)
+  ) cats.push('housing')
+  if (!/parking garage/i.test(b.name) && /\b(department|school|college|classroom|lab|chair|dean|program|institute)\b/i.test(depts)) cats.push('academic')
+  return cats
+}
+
 // Write merged GeoJSON: matched shapes get UofM's official name + summary fields
 const features = osm.features.map((f) => {
   const m = match.get(f.properties.osmId)
@@ -73,6 +94,7 @@ const features = osm.features.map((f) => {
       address: b.address,
       photo: b.photo,
       departmentCount: b.departments.length,
+      cats: categories(b).join(','),
     },
   }
 })
@@ -109,6 +131,7 @@ const index = uofm.map((b) => {
     osmId: f?.properties.osmId ?? null,
     center: f ? centroid(f.geometry) : null,
     departments: b.departments.map((d) => [d.name, d.room]),
+    cats: categories(b),
   }
 })
 await writeFile('public/data/search-index.json', JSON.stringify(index))

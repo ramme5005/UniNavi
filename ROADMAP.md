@@ -30,8 +30,8 @@ Portfolio project · solo developer · web + mobile · no login · React.
 - [ ] Link the remaining 20 UofM buildings (CERI houses, Honors Hall, Wellness Center, Clock Tower, Information Hub…) via `data/manual-matches.json` or by drawing their outlines
 - [ ] Building hours (not on the campus map pages — needs another public source)
 - [x] Search: building names, abbreviations ("FIT"), departments, room codes ("DH 214"), typo-tolerant; flies to and outlines the building
-- [ ] Category filter chips: Academic, Dining, Housing, Parking, Libraries, Athletics
-- [ ] "My location" blue dot
+- [x] Category tiles: Library, Academic, Dining, Housing, Parking (dims other buildings, frames the category) — Athletics still to do
+- [x] "My location" button + blue dot with accuracy halo
 
 ## Phase 2 — Parking (your priority feature)
 - [x] 43 lots scraped from UofM Parking & Transportation (permit types, spaces, gated, evening access, visitor rates)
@@ -45,11 +45,11 @@ Portfolio project · solo developer · web + mobile · no login · React.
 - [ ] Game-day / event closure notices (editable JSON file)
 
 ## Phase 3 — Navigation tracker
-- [ ] Walking path network (OSM footways + hand-drawn campus shortcuts)
-- [ ] A* routing between any two points or buildings
-- [ ] Route line + turn-by-turn steps panel (like Google's)
-- [ ] Accessible route option (avoid steps)
-- [ ] Live tracking: follow GPS, show progress, ETA, re-route when off-path
+- [x] Walking path network from OSM footways, sidewalks and crossings (`npm run fetch:paths`) — hand-drawn shortcuts still to do
+- [x] A* routing in the browser between your location, any building or lot
+- [x] Route line + turn-by-turn steps panel
+- [x] Accessible route option (avoid steps)
+- [x] Live tracking: follows GPS, ETA, re-routes when 35 m off-path; "Preview walk" simulation
 - [ ] "Arrived — entrance on your right" alert
 - [ ] Drive → park → walk combined route
 
@@ -60,10 +60,13 @@ Portfolio project · solo developer · web + mobile · no login · React.
 - [ ] Mini-map showing where you are and which way you're facing
 
 ## Phase 5 — Polish & portfolio
+- [x] Modern redesign: navy header, category tiles, bottom tabs (Map / Explore / Saved / Profile), bottom sheet on phones
+- [x] 3D campus map: extruded buildings, softer basemap colours, category colour-coding, 2D/3D toggle, compass
+- [x] Login, sign-up, password reset (Supabase Auth); permit synced to the profile
 - [ ] PWA: install prompt, offline caching of map + data
 - [ ] Dark mode, high contrast, keyboard + screen-reader support
 - [ ] Shareable links (`?building=dunn-hall`)
-- [ ] Favorites + recent places saved in the browser (no login)
+- [x] Saved places + recent destinations (Supabase account; app still works without login)
 - [ ] Deploy to a free host, write the README with screenshots and a demo GIF
 
 ## Stretch ideas

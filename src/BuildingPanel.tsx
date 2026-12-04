@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { Bookmark, BookmarkCheck, Navigation, X } from 'lucide-react'
 import { KIND_LABELS } from './campus'
 import type { BuildingProps } from './types'
 import { PERMITS, walkMinutes, type Lot, type PermitFilter } from './parking'
@@ -15,9 +16,13 @@ type Props = {
   nearby: { lot: Lot; m: number }[] | null
   permit: PermitFilter
   onPickLot: (lot: Lot) => void
+  /** null when the building has no map position */
+  onDirections: (() => void) | null
+  saved: boolean
+  onToggleSave: () => void
 }
 
-export default function BuildingPanel({ building, initialFilter = '', onClose, nearby, permit, onPickLot }: Props) {
+export default function BuildingPanel({ building, initialFilter = '', onClose, nearby, permit, onPickLot, onDirections, saved, onToggleSave }: Props) {
   const details = useUofMBuilding(building.uofmId)
   const [filter, setFilter] = useState(initialFilter)
   const [photoOk, setPhotoOk] = useState(true)
@@ -33,7 +38,7 @@ export default function BuildingPanel({ building, initialFilter = '', onClose, n
 
   return (
     <aside className="panel" aria-label={`${building.name} details`}>
-      <button className="close" onClick={onClose} aria-label="Close">×</button>
+      <button className="close" onClick={onClose} aria-label="Close"><X size={18} /></button>
 
       {photo && photoOk && (
         <figure className="photo">
@@ -57,8 +62,10 @@ export default function BuildingPanel({ building, initialFilter = '', onClose, n
       </dl>
 
       <div className="actions">
-        <button disabled>Directions</button>
-        <button disabled>Street view</button>
+        <button className="btn primary" disabled={!onDirections} onClick={onDirections ?? undefined}><Navigation size={16} /> Directions</button>
+        <button className={`btn ghost ${saved ? 'on' : ''}`} aria-pressed={saved} onClick={onToggleSave}>
+          {saved ? <BookmarkCheck size={16} /> : <Bookmark size={16} />} {saved ? 'Saved' : 'Save'}
+        </button>
         {details?.floorPlans && <a className="chip" href={details.floorPlans} target="_blank" rel="noreferrer">Floor plans ↗</a>}
       </div>
 

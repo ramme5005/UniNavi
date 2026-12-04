@@ -1,3 +1,4 @@
+import { Bookmark, BookmarkCheck, Navigation, X } from 'lucide-react'
 import { PERMITS, canUse, totalSpaces, type Lot, type ParkingData, type PermitFilter } from './parking'
 
 type Props = {
@@ -6,6 +7,9 @@ type Props = {
   permit: PermitFilter
   evening: boolean
   onClose: () => void
+  onDirections: (() => void) | null
+  saved: boolean
+  onToggleSave: () => void
 }
 
 const SPACE_LABELS: Record<string, string> = {
@@ -19,7 +23,7 @@ const SPACE_LABELS: Record<string, string> = {
   reserved: 'Reserved',
 }
 
-export default function LotPanel({ lot, data, permit, evening, onClose }: Props) {
+export default function LotPanel({ lot, data, permit, evening, onClose, onDirections, saved, onToggleSave }: Props) {
   const usable = canUse(lot, permit, evening)
   const { rates } = data
   const visitorInfo = lot.garage
@@ -32,7 +36,7 @@ export default function LotPanel({ lot, data, permit, evening, onClose }: Props)
 
   return (
     <aside className="panel" aria-label={`${lot.name} details`}>
-      <button className="close" onClick={onClose} aria-label="Close">×</button>
+      <button className="close" onClick={onClose} aria-label="Close"><X size={18} /></button>
       <div className="lot-head">
         <span className="lot-num" style={{ background: PERMITS[lot.primary].color }}>{lot.id}</span>
         <div>
@@ -42,6 +46,13 @@ export default function LotPanel({ lot, data, permit, evening, onClose }: Props)
             {lot.gated != null && ` · ${lot.gated ? 'Gated' : 'Not gated'}`}
           </p>
         </div>
+      </div>
+
+      <div className="actions">
+        <button className="btn primary" disabled={!onDirections} onClick={onDirections ?? undefined}><Navigation size={16} /> Directions</button>
+        <button className={`btn ghost ${saved ? 'on' : ''}`} aria-pressed={saved} onClick={onToggleSave}>
+          {saved ? <BookmarkCheck size={16} /> : <Bookmark size={16} />} {saved ? 'Saved' : 'Save'}
+        </button>
       </div>
 
       <div className="permit-badges">

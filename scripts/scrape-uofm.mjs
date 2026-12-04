@@ -83,3 +83,17 @@ for (const [id, listName] of ids) {
 
 await writeFile('public/data/uofm-buildings.json', JSON.stringify(buildings, null, 1))
 console.log(`\nSaved ${buildings.length} buildings to public/data/uofm-buildings.json`)
+
+// 3) The campus map's "Dining" and "Housing" pages — used for category filters
+const special = {}
+for (const page of ['dining', 'housing']) {
+  const $ = cheerio.load(await get(`${BASE}/welcome/special/${page}`, `special-${page}`))
+  const set = new Set()
+  $('a[href*="/welcome/bldg_dept/"], a[href*="/welcome/building/"]').each((_, a) => {
+    const m = $(a).attr('href').match(/\/welcome\/(?:bldg_dept|building)\/(\d+)/)
+    if (m) set.add(Number(m[1]))
+  })
+  special[page] = [...set]
+}
+await writeFile('data/uofm-special.json', JSON.stringify(special, null, 1))
+console.log(`Dining buildings: ${special.dining.join(', ')} · Housing buildings: ${special.housing.join(', ')}`)
